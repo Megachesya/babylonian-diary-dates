@@ -1,0 +1,181 @@
+Output of clean_run.sh, 24 December 2026.
+New empty folder on a rented Linux machine (Ubuntu), new virtual environment, only requirements.txt installed:
+Python 3.14.4, numpy 2.5.5, pyerfa 2.0.1.5. Probabilities can differ in the last digit with other versions.
+"+" lines are the commands. The last section, eclipses.py, was run with Python 3.12.16 and pyswisseph 2.10.3.2.
+
++ python date_diary.py --ebl BM 41497 --explain
+BM 41497   [eBL snapshot of 24 December 2026]
+
+engine 1: 9 entries read
+   month beginning in the evening of     5 Oct 301 BCE   p = 0.9995   SE 11, month VII
+   year (spring to spring) 301 BCE/300 BCE: p = 0.9995; next best 523 BCE: 0.0002
+
+engine 2: 9 entries read
+   month beginning in the evening of     5 Oct 301 BCE   p = 0.9997   SE 11, month VII
+   year (spring to spring) 301 BCE/300 BCE: p = 0.9997; next best 230 BCE: 0.0001
+
+The two engines agree on the year.
+
+   Entry by entry, best month (months beginning 5 Oct 301 BCE, 3 Nov 301 BCE):
+     ln L | night | entry -> computed
+     +4.2 |  20 | the moon was 2 ½ cubits below ε Leonis -> Moon 0.4 cubits behind, 3.3 below epsLeo (morning)
+     +1.3 |  26 | … 1 cubit in front of α Librae -> Moon 0.8 cubits behind, 2.3 below alpLib (morning)
+     +0.4 |  26 | moonrise to sunrise: 18° 50.' -> 22.2°
+     +2.4 |  30 | Jupiter was in Gemini -> Jupiter in Gemini 25°, elongation -139°
+     +2.4 |  12 | Venus in Virgo -> Venus in Virgo 15°, elongation -42°
+     +2.1 |  10 | Mercury, in the beginning of the month, in Libra? -> Mercury in Libra 14°, elongation -11°
+     +3.4 |  10 | the moon was … in front of η Piscium -> Moon 1.9 cubits in front of, 1.3 below etaPsc (evening)
+     +1.6 |  16 | sunset to moonrise: 10° -> 10.6°
+     +4.5 |  19 | the moon was 20 fingers behind α Leonis -> Moon 1.1 cubits behind, 0.2 above alpLeo (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 30 Sep 230 BCE, 30 Oct 230 BCE):
+     ln L | night | entry -> computed
+     +2.8 |  20 | the moon was 2 ½ cubits below ε Leonis -> Moon 1.9 cubits in front of, 1.9 below epsLeo (morning)
+     +4.2 |  26 | … 1 cubit in front of α Librae -> Moon 1.0 cubits in front of, 0.1 above alpLib (morning)
+     +0.7 |  26 | moonrise to sunrise: 18° 50.' -> 21.6°
+     +2.4 |  30 | Jupiter was in Gemini -> Jupiter in Gemini 20°, elongation -139°
+     -2.5 |   1 | Venus in Virgo -> Venus in Libra 4°, elongation -6°
+     +2.2 |   2 | Mercury, in the beginning of the month, in Libra? -> Mercury in Libra 15°, elongation +4°
+     +3.4 |  10 | the moon was … in front of η Piscium -> Moon 2.8 cubits in front of, 3.9 below etaPsc (evening)
+     +1.3 |  16 | sunset to moonrise: 10° -> 11.7°
+     +1.2 |  19 | the moon was 20 fingers behind α Leonis -> Moon 1.2 cubits in front of, 2.1 above alpLeo (morning)
++ python date_diary.py --ebl BM 47631 --top 3
+BM 47631   [eBL snapshot of 24 December 2026]
+
+engine 1: 8 entries read
+   month beginning in the evening of    22 Nov 224 BCE   p = 0.9998   SE 88, month IX
+   year (spring to spring) 224 BCE/223 BCE: p = 0.9999; next best 130 BCE: 0.0001
+
+engine 2: 7 entries read
+   month beginning in the evening of    22 Nov 224 BCE   p = 0.9730   SE 88, month IX
+   month beginning in the evening of    24 Oct 224 BCE   p = 0.0213   SE 88, month VIII
+   month beginning in the evening of    14 Nov 188 BCE   p = 0.0007   SE 124, month VIII
+   year (spring to spring) 224 BCE/223 BCE: p = 0.9943; next best 188 BCE: 0.0007
+
+The two engines agree on the year.
++ python date_diary.py --records ../data/records.csv --fragment BM 47631 --explain
+BM 47631   [records.csv]
+
+engine 2: 7 entries read
+   month beginning in the evening of    22 Nov 224 BCE   p = 0.9997   SE 88, month IX
+   year (spring to spring) 224 BCE/223 BCE: p = 0.9997; next best 205 BCE: 0.0000
+
+   Entry by entry, best month (months beginning 22 Nov 224 BCE):
+     ln L | night | entry -> computed
+     +1.5 |   5 | [position] ? 0.08 cubits alpLib -> Mars 0.0 cubits in front of, 0.2 above alpLib (morning)
+     +4.0 |   9 | [position] Moon below betAri -> Moon 0.9 cubits in front of, 1.7 below betAri (evening)
+     +1.6 |  13 | [lunar_interval] Moon moonrise to sunset 13 -> 12.6°
+     +2.3 |  13 | [position] Moon behind zetTau -> Moon 3.0 cubits behind, 1.7 above zetTau (evening)
+     -0.2 |  14 | [lunar_interval] Moon sunset to moonrise 2.33 -> 2.0°
+     +3.4 |  25 | [position] Moon behind betSco -> Moon 4.4 cubits behind, 2.3 below betSco (morning)
+     +5.0 |  27 | [position] Moon 1 cubits below Jupiter -> Moon 0.0 cubits behind, 1.0 below Jupiter (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 26 Jun 205 BCE, 22 Nov 205 BCE):
+     ln L | night | entry -> computed
+     -0.1 |   1 | [position] ? 0.08 cubits alpLib -> Venus 0.0 cubits behind, 0.8 above alpLib (morning)
+     +4.2 |   9 | [position] Moon below betAri -> Moon 0.7 cubits in front of, 1.7 below betAri (evening)
+     +1.6 |  13 | [lunar_interval] Moon moonrise to sunset 13 -> 12.6°
+     +2.3 |  13 | [position] Moon behind zetTau -> Moon 2.9 cubits behind, 1.5 above zetTau (evening)
+     -0.2 |  14 | [lunar_interval] Moon sunset to moonrise 2.33 -> 2.6°
+     -3.0 |  25 | [position] Moon behind betSco -> Moon 67.2 cubits in front of, 0.1 above betSco (morning)
+     +2.4 |  28 | [position] Moon 1 cubits below Jupiter -> Moon 2.3 cubits behind, 1.2 below Jupiter (morning)
++ python date_diary.py --ebl BM 40079 --top 3 --engine 2
+BM 40079   [eBL snapshot of 24 December 2026]
+
+engine 2: 31 entries read
+   month beginning in the evening of     5 Oct 301 BCE   p = 1.0000   SE 11, month VII
+   year (spring to spring) 301 BCE/300 BCE: p = 1.0000; next best 98 BCE: 0.0000
++ python date_diary.py --ebl BM 45608 --top 3
+BM 45608   [eBL snapshot of 24 December 2026]
+
+engine 1: 97 entries read
+   month beginning in the evening of    25 Apr 210 BCE   p = 1.0000   SE 102, month II
+   year (spring to spring) 210 BCE/209 BCE: p = 1.0000; next best 211 BCE: 0.0000
+
+engine 2: 88 entries read
+   month beginning in the evening of    24 May 210 BCE   p = 1.0000   SE 102, month III
+   year (spring to spring) 210 BCE/209 BCE: p = 1.0000; next best 413 BCE: 0.0000
+
+The two engines agree on the year.
++ python date_diary.py --text examples/fragment_translation.txt --top 3
+your fragment   [fragment_translation.txt]
+
+engine 1: 9 entries read
+   month beginning in the evening of     5 Oct 301 BCE   p = 0.9995   SE 11, month VII
+   year (spring to spring) 301 BCE/300 BCE: p = 0.9995; next best 523 BCE: 0.0002
+
+engine 2: 9 entries read
+   month beginning in the evening of     5 Oct 301 BCE   p = 0.9996   SE 11, month VII
+   year (spring to spring) 301 BCE/300 BCE: p = 0.9996; next best 168 BCE: 0.0002
+
+The two engines agree on the year.
++ python date_diary.py --records examples/my_entries.csv --from -330 --to -60 --top 3
+my piece   [my_entries.csv]
+
+engine 2: 5 entries read
+   month beginning in the evening of    22 Nov 224 BCE   p = 0.9962   SE 88, month IX
+   month beginning in the evening of    14 Nov 188 BCE   p = 0.0010   SE 124, month VIII
+   month beginning in the evening of    17 Nov 153 BCE   p = 0.0006   SE 159, month IX
+   year (spring to spring) 224 BCE/223 BCE: p = 0.9962; next best 188 BCE: 0.0010
++ python reproduce.py
+fragment       published here | entries of records.csv: n, p(year), next year, p | engine 1: n, year, p(year)
+BM 46068       25 Oct 376 BCE |  8  0.9995  580 BCE 0.0005 |  4  376 BCE 0.9729  ok
+BM 36684        3 Oct 374 BCE | 14  0.9994  170 BCE 0.0004 | 10  374 BCE 0.7558  ok
+BM 32334       29 Sep 333 BCE | 13  0.9988  316 BCE 0.0010 | 10  333 BCE 0.7299  ok
+BM 35596       15 Nov 321 BCE | 10  0.9997  454 BCE 0.0002 | 10  321 BCE 0.9997  ok
+BM 41497        5 Oct 301 BCE |  9  0.9997  230 BCE 0.0001 |  9  301 BCE 0.9995  ok
+BM 32554       10 Apr 290 BCE | 10  0.9936  230 BCE 0.0021 |  8  290 BCE 0.9428  ok
+Rm 719          7 Nov 266 BCE | 12  1.0000  247 BCE 0.0000 | 10  266 BCE 0.9997  ok
+BM 46053        5 Jun 260 BCE | 12  0.9974   57 BCE 0.0010 |  8  260 BCE 0.9082  ok
+BM 34182        2 Feb 227 BCE |  5  0.9791  252 BCE 0.0117 |  5  228 BCE 0.9999  ok
+BM 47631       22 Nov 224 BCE |  7  0.9997  205 BCE 0.0000 |  8  224 BCE 0.9999  ok
+BM 41587       23 Apr 218 BCE |  8  1.0000  312 BCE 0.0000 |  6  218 BCE 1.0000  ok
+BM 31730       25 Apr 210 BCE | 15  1.0000   77 BCE 0.0000 | 12  210 BCE 0.9927  ok
+BM 55564       31 May 208 BCE | 19  0.8024  351 BCE 0.1296 | 17  208 BCE 0.9867  ok
+BM 36778       11 Feb 206 BCE |  4  0.9999  114 BCE 0.0001 |  4  207 BCE 0.9717  ok
+BM 35682        9 Jan 203 BCE | 14  1.0000  714 BCE 0.0000 | 11  204 BCE 1.0000  ok
+BM 33887       17 Feb 193 BCE |  7  1.0000  265 BCE 0.0000 |  6  194 BCE 0.9733  ok
+BM 35126       18 Jun 188 BCE |  9  0.8483  321 BCE 0.1465 |  7  188 BCE 0.9757  ok
+BM 32309       16 Jul 185 BCE | 15  1.0000  706 BCE 0.0000 | 11  185 BCE 0.9997  ok
+BM 42818        5 Jul 184 BCE |  4  0.9781  165 BCE 0.0066 |  4  184 BCE 0.9305  ok
+BM 35416        5 Apr 173 BCE | 24  0.9996  376 BCE 0.0004 | 13  173 BCE 0.9260  ok
+BM 47878       31 Mar 167 BCE |  9  1.0000  373 BCE 0.0000 |  8  167 BCE 0.9992  ok
+BM 35105        1 Apr 159 BCE |  9  0.9957  229 BCE 0.0016 |  6  159 BCE 0.5700  ok
+BM 35479        6 Jul 157 BCE | 15  1.0000  697 BCE 0.0000 | 13  157 BCE 1.0000  ok
+BM 35819       15 Nov 142 BCE |  7  0.9983   71 BCE 0.0014 |  6  142 BCE 0.9958  ok
+BM 46007       14 Oct 139 BCE | 10  0.9682  299 BCE 0.0088 |  9  139 BCE 0.9867  ok
+BM 35752       22 Jun 134 BCE |  4  0.9337  217 BCE 0.0220 |  5  134 BCE 0.9237  ok
+BM 33764        4 Feb 124 BCE |  8  1.0000  646 BCE 0.0000 |  8  125 BCE 0.9996  ok
+BM 33649       14 Dec 123 BCE | 17  1.0000  345 BCE 0.0000 | 13  123 BCE 1.0000  ok
+BM 45798       23 May 123 BCE | 13  0.9993  326 BCE 0.0007 | 12  123 BCE 0.9981  ok
+BM 46148       21 Apr 112 BCE |  6  0.9998  652 BCE 0.0001 |  4  112 BCE 0.9603  ok
+BM 35598       12 Apr 103 BCE | 19  1.0000  605 BCE 0.0000 | 18  103 BCE 1.0000  ok
+
+31 of 31: both readings give the year of data/dates.csv; at least one of them reaches 0.95 for 30
++ python run_control.py quick
+
+Engine 1, 60 dated diaries: 58 texts with at least one entry
+   probability of the year 0.99-1.00: right   37 of   37
+   probability of the year 0.95-0.99: right    3 of    3
+   probability of the year 0.90-0.95: right    0 of    0
+   probability of the year 0.80-0.90: right    2 of    2
+   probability of the year 0.60-0.80: right    1 of    2
+   probability of the year 0.00-0.60: right    6 of   14
+   >= 0.95 together: right 40 of 40
+
+Engine 2, 60 dated diaries: 60 texts with at least one entry
+   probability of the year 0.99-1.00: right   34 of   34
+   probability of the year 0.95-0.99: right    3 of    3
+   probability of the year 0.90-0.95: right    1 of    1
+   probability of the year 0.80-0.90: right    4 of    5
+   probability of the year 0.60-0.80: right    0 of    0
+   probability of the year 0.00-0.60: right    6 of   17
+   >= 0.95 together: right 37 of 37
+
++ python eclipses.py
+BM 47631: text 71° after sunset, omitted; computed middle of the eclipse on Earth 20 Dec 224 BCE, 70.9° after sunset
+BM 34182: text the 29th, 16° after sunrise; computed middle of the eclipse on Earth 3 Mar 227 BCE, 17.2° after sunrise
+BM 32334: text [x]+1 double-hours (30° each) after sunrise; computed middle of the eclipse on Earth 27 Oct 333 BCE, 46.0° after sunrise
+BM 31990: 1055 umbral lunar eclipses 720-40 BCE, 634 of them visible at Babylon;
+   Venus, Mercury, Saturn up, then Mercury and Saturn set: [('20 Dec 513 BCE', 95), ('17 Jul 439 BCE', 298), ('21 Aug 255 BCE', 330)] (longitude of the Moon)
+   and the Moon at the end of Aquarius (320-333): ['21 Aug 255 BCE']

@@ -1,0 +1,6 @@
+fragment,section,day_from,day_to,time,kind,body,relation,target,distance_cubits,offset_east_cubits,offset_north_cubits,sign,event,direction,interval,value,uncertain
+my piece,a0,13,,evening,position,Moon,behind,zetTau,,,,,,,,,
+my piece,a0,13,,,lunar_interval,Moon,,,,,,,,,moonrise to sunset,13,
+my piece,a0,9,,evening,position,Moon,below,betAri,,,,,,,,,
+my piece,b0,25,,morning,position,Moon,behind,betSco,,,,,,,,,
+my piece,b0,27,28,morning,position,Moon,below,Jupiter,1,,,,,,,,

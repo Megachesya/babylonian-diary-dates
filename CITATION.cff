@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use these dates, tables or programs, please cite this package, and the eBL and ADART IV for the texts."
+type: dataset
+title: "Dates for 31 undated Babylonian Astronomical Diaries from the sky they record, and a program that dates others"
+authors:
+  - name: "Megachesya"
+    affiliation: "Independent researcher"
+date-released: 2026-12-29
+repository-code: "https://github.com/Megachesya/babylonian-diary-dates"
+url: "https://github.com/Megachesya/babylonian-diary-dates"
+version: "1.0"
+license: CC-BY-NC-SA-4.0
+abstract: "Proposed months and years for 31 fragments of the Babylonian Astronomical Diaries published without a date in ADART IV (2022), with all entries, residuals, control runs and the dating program. Analysis, programs and drafts were made by Claude, an AI system of Anthropic."
+keywords: [Babylonian Astronomical Diaries, cuneiform, chronology, historical astronomy, Seleucid Babylonia]
+references:
+  - type: book
+    title: "Astronomical Diaries and Related Texts from Babylonia, vol. IV: Undated Diaries and Addenda"
+    authors: [{family-names: Hunger, given-names: Hermann}]
+    year: 2022
+    doi: 10.1553/978OEAW90325
+  - type: website
+    title: "electronic Babylonian Library"
+    authors: [{name: "eBL, LMU München / Bayerische Akademie der Wissenschaften"}]
+    url: "https://www.ebl.lmu.de"
+  - type: article
+    title: "Automated, auditable dating of the Babylonian Astronomical Diaries with language models and astronomical tools"
+    authors: [{family-names: "Carrit Delgado Pinheiro", given-names: Lucas}, {family-names: Ting, given-names: Yuan-Sen}]
+    year: 2026
+    url: "https://arxiv.org/abs/2610.34297"

@@ -1,0 +1,3 @@
+numpy>=1.26
+pyerfa>=2.0.1
+# only for build_sky.py (optional): pyswisseph==2.10.3.2

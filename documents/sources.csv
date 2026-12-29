@@ -1,0 +1,16 @@
+what,link,accessed,licence,used_for
+"Transliterations, English translations, references and catalogue data of 1,554 diaries",https://www.ebl.lmu.de (interface: /api/fragments/…),2026-12-24,CC BY-NC-SA 4.0,the texts that were dated and the dated control
+Photographs of BM 41497 and BM 40079,https://www.ebl.lmu.de/library/BM.41497 ; https://www.ebl.lmu.de/library/BM.40079,2026-12-24,"© The Trustees of the British Museum, CC BY-NC-SA 4.0",figure 3 of the article (figures/fig3)
+"H. Hunger, Astronomical Diaries and Related Texts from Babylonia IV: Undated Diaries and Addenda, Vienna 2022",https://doi.org/10.1553/978OEAW90325,not seen; cited after the eBL,copyright,edition of the undated diaries; page numbers
+"A. J. Sachs and H. Hunger, ADART I-III, Vienna 1988-1996; H. Hunger, ADART VI, Vienna 2006",https://www.ebl.lmu.de,through the eBL,CC BY-NC-SA 4.0 in the eBL,dated control; dated diaries of the same months; ADART VI no. 15 for the eclipse on BM 47631
+"L. Carrit Delgado Pinheiro et al., preprint",https://arxiv.org/abs/2610.34297,2026-12-24,CC BY 4.0,comparison (section 7)
+Data of the preprint: data/results/adart_iv_dates.parquet,https://github.com/tingyuansen/Babylonian_Dating,2026-12-24,"CC BY 4.0 (data), MIT (code)",comparison_arxiv_2610_34297.csv
+Swiss Ephemeris through pyswisseph 2.10.3.2,https://www.astro.com/swisseph/,2026-12-24,AGPL or commercial,"sky tables, eclipses"
+JPL DE441 through Skyfield 1.55,https://ssd.jpl.nasa.gov/planets/eph_export.html,2026-12-24,public domain (US government),second calculation of the 31 months and of the eclipses
+"Bright Star Catalogue, 5th revised edition",https://cdsarc.cds.unistra.fr/viz-bin/cat/V/50,2026-12-24,public data,star positions
+ERFA (long-term precession) through pyerfa,https://github.com/liberfa/pyerfa,2026-12-24,BSD,star positions
+"B. van Leeuwen, J. L. van Zanden, R. J. van der Spek, Monthly prices of various commodities in Babylon, -582 BC to -61 BC, DataverseNL 2025",https://doi.org/10.34894/VJZ5Z9,2026-12-24,CC0,comparison of prices
+"J. M. Steele, Observations and Predictions of Eclipse Times by Astronomers in the Pre-Telescopic Period, PhD thesis, Durham 1998",http://etheses.dur.ac.uk/,2026-12-24,"open access, copyright of the author",error of Babylonian eclipse predictions
+"P. J. Huber and S. De Meis, Babylonian Eclipse Observations from 750 BC to 1 BC, Milan 2004",,2026-12-24,copyright; not reproduced,check whether the eclipses are already listed
+"CDLI, Cuneiform Digital Library Initiative, 32 records",https://cdli.earth,2026-12-24,see cdli.earth,check whether a date is recorded; CDLI numbers
+"R. J. van der Spek, I. L. Finkel, R. Pirngruber, K. Stevens, Babylonian Chronographic Texts from the Hellenistic Period, Atlanta 2025",,not seen; cited after the eBL,copyright,control group S; check of novelty through the references of the eBL

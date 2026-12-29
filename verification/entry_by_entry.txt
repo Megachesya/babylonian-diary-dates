@@ -1,0 +1,920 @@
+
+===== BM 46068: 25 Oct 376 BCE, Artaxerxes II 29, VIII
+
+   Entry by entry, best month (months beginning 25 Oct 376 BCE):
+     ln L | night | entry -> computed
+     +3.4 |   5 | [position] Moon behind delCap -> Moon 1.8 cubits behind, 0.6 below delCap (evening)
+     +0.3 |   7 | [position] ? 1.83 cubits alpVir/betVir/gamVir -> Venus 0.0 cubits in front of, 1.6 above alpVir (morning)
+     +4.2 |   7 | [visibility] Mercury first east Libra -> Mercury in Libra 28°, elongation -14°
+     +2.7 |  10 | [position] Moon 1.83 cubits behind alpAri -> Moon 0.5 cubits behind, 3.3 below alpAri (evening)
+     +1.6 |  12 | [lunar_interval] Moon sunrise to moonset 2.83 -> 3.7°
+     +1.2 |  13 | [lunar_interval] Moon sunset to moonrise 1 -> -0.9°
+     +3.4 |  17 | [position] Moon in front of epsLeo -> Moon 1.7 cubits in front of, 2.8 below epsLeo (morning)
+     +4.3 |  21 | [position] Moon 2.5 cubits in front of gamVir -> Moon 2.4 cubits in front of, 1.7 below gamVir (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 30 Oct 580 BCE):
+     ln L | night | entry -> computed
+     +3.4 |   5 | [position] Moon behind delCap -> Moon 4.3 cubits behind, 0.1 above delCap (evening)
+     -1.9 |   7 | [position] ? 1.83 cubits alpVir/betVir/gamVir -> Saturn 11.4 cubits behind, 1.9 above alpVir (evening)
+     +2.9 |   7 | [visibility] Mercury first east Libra -> Mercury in Libra 30°, elongation -19°
+     +4.2 |  10 | [position] Moon 1.83 cubits behind alpAri -> Moon 2.3 cubits behind, 2.9 below alpAri (evening)
+     -0.2 |  12 | [lunar_interval] Moon sunrise to moonset 2.83 -> -1.3°
+     -0.9 |  13 | [lunar_interval] Moon sunset to moonrise 1 -> -4.3°
+     +3.4 |  17 | [position] Moon in front of epsLeo -> Moon 1.6 cubits in front of, 3.3 below epsLeo (morning)
+     +4.3 |  21 | [position] Moon 2.5 cubits in front of gamVir -> Moon 2.4 cubits in front of, 2.2 below gamVir (morning)
+
+===== BM 36684: 3 Oct 374 BCE, Artaxerxes II 31, VII–VIII
+
+   Entry by entry, best month (months beginning 3 Oct 374 BCE, 2 Nov 374 BCE):
+     ln L | night | entry -> computed
+     +0.0 |  23 | [position] ? 1.5 cubits in front of gamVir -> Moon 0.9 cubits in front of, 3.1 below gamVir (morning)
+     +3.7 |  13 | [position] Mercury 1.4 cubits in front of Venus -> Mercury 1.4 cubits in front of, 0.3 above Venus (morning)
+     +3.6 |  26 | [position] Moon 1 cubits in front of Saturn -> Moon 0.8 cubits in front of, 3.3 below Saturn (morning)
+     +3.7 |  28 | [visibility] Mercury last east Scorpius -> Mercury in Scorpius 1°, elongation -10°
+     +0.4 |   1 | [sign] Venus/Mercury/Mars Virgo -> Mercury in Virgo 26°, elongation -17°
+     +1.9 |  17 | [sign] Venus/Mercury/Mars Libra -> Mercury in Libra 14°, elongation -15°
+     -1.4 |  10 | [sign] Jupiter/Mars Taurus -> Jupiter in Aries 18°, elongation +175°
+     +1.6 |  13 | [lunar_interval] Moon moonset to sunrise 7 -> 7.1°
+     -1.9 |  14 | [position] ? 0.5 cubits gamCnc/etaCnc -> Moon 20.0 cubits in front of, 1.0 above etaCnc (evening)
+     +0.8 |  14 | [lunar_interval] Moon sunrise to moonset 14 -> 11.4°
+     +1.5 |  15 | [lunar_interval] Moon sunset to moonrise 8 -> 7.0°
+     +2.6 |  17 | [visibility] Venus ? east -> Venus in Scorpius 23°, elongation -6°
+     +3.0 |  20 | [position] Moon 2 cubits in front of betVir -> Moon 2.0 cubits in front of, 1.7 below betVir (morning)
+     +1.9 |  21 | [position] ? 2.67 cubits alpVir/betVir/gamVir -> Moon 2.5 cubits in front of, 3.2 below gamVir (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 28 Sep 170 BCE, 27 Oct 170 BCE):
+     ln L | night | entry -> computed
+     +0.1 |  24 | [position] ? 1.5 cubits in front of gamVir -> Moon 1.9 cubits in front of, 2.6 below gamVir (morning)
+     +1.2 |  22 | [position] Mercury 1.4 cubits in front of Venus -> Mercury 1.3 cubits in front of, 2.8 above Venus (morning)
+     +4.3 |  25 | [position] Moon 1 cubits in front of Saturn -> Moon 1.3 cubits in front of, 2.7 below Saturn (morning)
+     -1.0 |  28 | [visibility] Mercury last east Scorpius -> Mercury in Libra 21°, elongation -12°
+     +0.6 |   4 | [sign] Venus/Mercury/Mars Virgo -> Mercury in Virgo 23°, elongation -16°
+     +1.9 |  24 | [sign] Venus/Mercury/Mars Libra -> Venus in Libra 15°, elongation -14°
+     -1.4 |  10 | [sign] Jupiter/Mars Taurus -> Mars in Cancer 8°, elongation -97°
+     +0.6 |  13 | [lunar_interval] Moon moonset to sunrise 7 -> 4.0°
+     +1.6 |  14 | [position] ? 0.5 cubits gamCnc/etaCnc -> Jupiter 1.2 cubits behind, 0.5 below etaCnc (evening)
+     +1.6 |  14 | [lunar_interval] Moon sunrise to moonset 14 -> 14.7°
+     +1.6 |  15 | [lunar_interval] Moon sunset to moonrise 8 -> 8.0°
+     -2.1 |  17 | [visibility] Venus ? east -> Venus in Libra 15°, elongation -38°
+     +1.9 |  20 | [position] Moon 2 cubits in front of betVir -> Moon 3.1 cubits in front of, 1.2 below betVir (morning)
+     +2.0 |  21 | [position] ? 2.67 cubits alpVir/betVir/gamVir -> Moon 2.8 cubits behind, 1.7 below betVir (morning)
+
+===== BM 32334: 29 Sep 333 BCE, Darius III 3, VII
+
+   Entry by entry, best month (months beginning 29 Sep 333 BCE, 23 Feb 332 BCE):
+     ln L | night | entry -> computed
+     +0.9 |   6 | [position] ? 2 cubits betCap/gamCap/delCap -> Moon 2.8 cubits behind, 0.4 below betCap (evening)
+     +5.3 |  11 | [position] Mars 1.17 cubits above alpVir -> Mars 0.1 cubits in front of, 1.3 above alpVir (morning)
+     +3.1 |  12 | [position] Moon 3 cubits below alpAri -> Moon 0.2 cubits in front of, 3.4 below alpAri (morning)
+     +1.4 |  14 | [lunar_interval] Moon sunset to moonrise 4 -> 5.3°
+     +4.1 |  18 | [position] Moon 4 cubits below betGem -> Moon 0.9 cubits in front of, 4.7 below betGem (morning)
+     +2.3 |  21 | [position] Moon 1 cubits in front of alpLeo -> Moon 1.0 cubits in front of, 2.6 below alpLeo (morning)
+     +1.2 |  23 | [position] Moon in front of betVir -> Moon 1.7 cubits in front of, 2.6 below betVir (morning)
+     +1.4 |  25 | [position] ? 2.5 cubits alpVir -> Moon 2.2 cubits in front of, 1.0 below alpVir (morning)
+     +1.8 |  25 | [position] ? below Venus -> Moon 0.3 cubits behind, 1.6 below Venus (morning)
+     +0.7 |  14 | [position] Moon in front of betVir -> Moon 0.9 cubits in front of, 2.4 below betVir (evening)
+     +0.4 |  16 | [lunar_interval] Moon sunrise to moonset 6.67 -> 3.4°
+     +2.3 |  18 | [position] Moon 2.5 cubits behind alpLib -> Moon 2.4 cubits behind, 0.9 below alpLib (morning)
+     +3.4 |  25 | [position] Moon behind delCap -> Moon 2.3 cubits behind, 2.9 above delCap (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 22 Sep 316 BCE, 15 Feb 315 BCE):
+     ln L | night | entry -> computed
+     +0.2 |   6 | [position] ? 2 cubits betCap/gamCap/delCap -> Moon 3.8 cubits in front of, 2.0 above gamCap (evening)
+     +5.0 |   7 | [position] Mars 1.17 cubits above alpVir -> Mars 0.0 cubits behind, 1.2 above alpVir (morning)
+     +2.6 |  12 | [position] Moon 3 cubits below alpAri -> Moon 0.8 cubits in front of, 2.5 below alpAri (morning)
+     +1.0 |  14 | [lunar_interval] Moon sunset to moonrise 4 -> 6.3°
+     +2.0 |  18 | [position] Moon 4 cubits below betGem -> Moon 2.4 cubits in front of, 3.4 below betGem (morning)
+     +0.7 |  21 | [position] Moon 1 cubits in front of alpLeo -> Moon 2.2 cubits in front of, 2.0 below alpLeo (morning)
+     +1.2 |  23 | [position] Moon in front of betVir -> Moon 2.4 cubits in front of, 2.6 below betVir (morning)
+     +0.5 |  25 | [position] ? 2.5 cubits alpVir -> Moon 2.1 cubits in front of, 1.5 below alpVir (morning)
+     -1.9 |  18 | [position] ? below Venus -> Mercury 10.0 cubits in front of, 0.2 below Venus (morning)
+     +0.7 |  14 | [position] Moon in front of betVir -> Moon 1.7 cubits in front of, 2.6 below betVir (evening)
+     +1.6 |  16 | [lunar_interval] Moon sunrise to moonset 6.67 -> 6.8°
+     +2.0 |  18 | [position] Moon 2.5 cubits behind alpLib -> Moon 3.2 cubits behind, 2.0 below alpLib (morning)
+     +3.4 |  25 | [position] Moon behind delCap -> Moon 3.6 cubits behind, 2.6 above delCap (morning)
+
+===== BM 35596: 15 Nov 321 BCE, Philip III 3, VIII
+
+   Entry by entry, best month (months beginning 15 Nov 321 BCE, 14 Dec 321 BCE):
+     ln L | night | entry -> computed
+     +2.4 |  15 | [sign] Jupiter Libra -> Jupiter in Libra 15°, elongation -56°
+     -1.4 |  30 | [sign] Venus Gemini -> Venus in Capricorn 20°, elongation +23°
+     +5.5 |   2 | [position] Moon 1 cubits below delCap -> Moon 0.5 cubits in front of, 0.9 below delCap (evening)
+     +4.3 |   7 | [position] Moon 1.33 cubits behind etaPsc -> Moon 0.9 cubits behind, 1.8 below etaPsc (evening)
+     +4.3 |   8 | [position] Moon 2.5 cubits behind alpAri -> Moon 2.4 cubits behind, 3.4 below alpAri (evening)
+     +1.3 |  10 | [position] Moon 1.5 cubits behind alpTau -> Moon 1.1 cubits behind, 4.3 above alpTau (evening)
+     +1.6 |  13 | [lunar_interval] Moon moonrise to sunset 14.5 -> 14.5°
+     +4.2 |  13 | [position] Moon 2 cubits behind betGem -> Moon 1.6 cubits behind, 1.0 below betGem (evening)
+     +2.5 |  15 | [position] Moon 0.5 cubits above alpLeo -> Moon 0.8 cubits behind, 1.0 above alpLeo (morning)
+     +2.4 |  17 | [position] Moon 0.33 cubits in front of betVir -> Moon 1.0 cubits behind, 0.1 below betVir (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 16 Nov 454 BCE, 15 Dec 454 BCE):
+     ln L | night | entry -> computed
+     -2.8 |   1 | [sign] Jupiter Libra -> Jupiter in Leo 4°, elongation -114°
+     -1.4 |   1 | [sign] Venus Gemini -> Venus in Scorpius 16°, elongation -12°
+     +4.3 |   2 | [position] Moon 1 cubits below delCap -> Moon 0.9 cubits in front of, 1.5 below delCap (evening)
+     +4.4 |   7 | [position] Moon 1.33 cubits behind etaPsc -> Moon 1.1 cubits behind, 4.0 below etaPsc (evening)
+     +1.3 |   8 | [position] Moon 2.5 cubits behind alpAri -> Moon 2.6 cubits behind, 5.5 below alpAri (evening)
+     +4.4 |  10 | [position] Moon 1.5 cubits behind alpTau -> Moon 1.3 cubits behind, 2.5 above alpTau (evening)
+     +1.6 |  13 | [lunar_interval] Moon moonrise to sunset 14.5 -> 15.4°
+     +3.9 |  13 | [position] Moon 2 cubits behind betGem -> Moon 1.3 cubits behind, 1.4 below betGem (evening)
+     +0.0 |  15 | [position] Moon 0.5 cubits above alpLeo -> Moon 0.2 cubits behind, 1.9 above alpLeo (morning)
+     +4.1 |  17 | [position] Moon 0.33 cubits in front of betVir -> Moon 0.3 cubits behind, 1.6 above betVir (morning)
+
+===== BM 41497: 5 Oct 301 BCE, SE 11, VII–VIII
+
+   Entry by entry, best month (months beginning 5 Oct 301 BCE, 3 Nov 301 BCE):
+     ln L | night | entry -> computed
+     +4.2 |  20 | [position] Moon 2.5 cubits below epsLeo -> Moon 0.4 cubits behind, 3.3 below epsLeo (morning)
+     +1.3 |  26 | [position] ? 1 cubits in front of alpLib -> Moon 0.8 cubits behind, 2.3 below alpLib (morning)
+     +0.4 |  26 | [lunar_interval] Moon moonrise to sunrise 18.83 -> 22.2°
+     +2.4 |  30 | [sign] Jupiter Gemini -> Jupiter in Gemini 25°, elongation -139°
+     +2.4 |  12 | [sign] Venus Virgo -> Venus in Virgo 15°, elongation -42°
+     +2.1 |  10 | [sign] Mercury Libra -> Mercury in Libra 14°, elongation -11°
+     +3.4 |  10 | [position] Moon in front of etaPsc -> Moon 1.9 cubits in front of, 1.3 below etaPsc (evening)
+     +1.6 |  16 | [lunar_interval] Moon sunset to moonrise 10 -> 10.6°
+     +4.4 |  19 | [position] Moon 0.83 cubits behind alpLeo -> Moon 1.1 cubits behind, 0.2 above alpLeo (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 30 Sep 230 BCE, 30 Oct 230 BCE):
+     ln L | night | entry -> computed
+     +2.8 |  20 | [position] Moon 2.5 cubits below epsLeo -> Moon 1.9 cubits in front of, 1.9 below epsLeo (morning)
+     +4.2 |  26 | [position] ? 1 cubits in front of alpLib -> Moon 1.0 cubits in front of, 0.1 above alpLib (morning)
+     +0.7 |  26 | [lunar_interval] Moon moonrise to sunrise 18.83 -> 21.6°
+     +2.4 |  30 | [sign] Jupiter Gemini -> Jupiter in Gemini 20°, elongation -139°
+     -2.5 |   1 | [sign] Venus Virgo -> Venus in Libra 4°, elongation -6°
+     +2.2 |   2 | [sign] Mercury Libra -> Mercury in Libra 15°, elongation +4°
+     +3.4 |  10 | [position] Moon in front of etaPsc -> Moon 2.8 cubits in front of, 3.9 below etaPsc (evening)
+     +1.3 |  16 | [lunar_interval] Moon sunset to moonrise 10 -> 11.7°
+     +1.2 |  19 | [position] Moon 0.83 cubits behind alpLeo -> Moon 1.2 cubits in front of, 2.1 above alpLeo (morning)
+
+===== BM 32554: 10 Apr 290 BCE, SE 22, I
+
+   Entry by entry, best month (months beginning 10 Apr 290 BCE, 4 Sep 290 BCE):
+     ln L | night | entry -> computed
+     +2.0 |  12 | [position] Moon 3 cubits in front of alpLib -> Moon 4.8 cubits in front of, 1.7 above alpLib (evening)
+     +0.6 |  13 | [lunar_interval] Moon sunrise to moonset 4.67 -> 3.0°
+     +0.1 |  20 | [position] ? 3 cubits betCap/gamCap/delCap -> Moon 4.5 cubits behind, 0.2 above delCap (morning)
+     +1.6 |  26 | [lunar_interval] Moon moonrise to sunrise 13 -> 12.2°
+     +2.1 |  14 | [not_visible] Jupiter -> Jupiter in Taurus 5°, elongation -0°
+     +1.3 |  30 | [not_visible] Mars -> Mars in Taurus 22°, elongation +2°
+     +1.5 |  26 | [position] Moon/Mars 1.17 cubits behind Saturn -> Moon 0.4 cubits behind, 0.6 above Saturn (morning)
+     +5.5 |  29 | [position] Saturn 0.25 cubits above betVir -> Saturn 0.0 cubits in front of, 0.5 above betVir (morning)
+     +1.6 |  12 | [sign] Mars/Venus Leo -> Mars in Leo 15°, elongation -40°
+     -1.3 |   1 | [not_visible] Mercury -> Mercury in Libra 2°, elongation +18°
+
+   Entry by entry, best month of the strongest rival year (months beginning 20 Apr 348 BCE, 17 Jul 348 BCE):
+     ln L | night | entry -> computed
+     +4.1 |  12 | [position] Moon 3 cubits in front of alpLib -> Moon 2.5 cubits in front of, 0.8 above alpLib (evening)
+     +0.6 |  14 | [lunar_interval] Moon sunrise to moonset 4.67 -> 3.3°
+     +1.8 |  20 | [position] ? 3 cubits betCap/gamCap/delCap -> Moon 0.5 cubits behind, 2.1 above delCap (morning)
+     -1.2 |  26 | [lunar_interval] Moon moonrise to sunrise 13 -> 19.3°
+     -0.8 |  30 | [not_visible] Jupiter -> Jupiter in Gemini 15°, elongation +14°
+     -2.3 |  30 | [not_visible] Mars -> Mars in Cancer 1°, elongation +31°
+     +1.9 |  30 | [position] Moon/Mars 1.17 cubits behind Saturn -> Moon 1.6 cubits behind, 0.8 below Saturn (morning)
+     +1.9 |  26 | [position] Saturn 0.25 cubits above betVir -> Saturn 1.9 cubits behind, 0.6 above betVir (evening)
+     +2.1 |  13 | [sign] Mars/Venus Leo -> Venus in Leo 14°, elongation +6°
+     +0.4 |   4 | [not_visible] Mercury -> Mercury in Leo 0°, elongation +0°
+
+===== Rm 719: 7 Nov 266 BCE, SE 46, VIII
+
+   Entry by entry, best month (months beginning 7 Nov 266 BCE, 7 Dec 266 BCE, 4 Feb 265 BCE):
+     ln L | night | entry -> computed
+     +1.6 |  15 | [position] ? 0.83 cubits above Mars -> Moon 0.3 cubits in front of, 1.0 above Mars (morning)
+     +4.1 |  22 | [position] Moon 0.83 cubits above alpVir -> Moon 0.1 cubits in front of, 0.9 above alpVir (morning)
+     +2.3 |  24 | [position] ? 2.5 cubits alpLib -> Moon 2.3 cubits behind, 1.2 below alpLib (morning)
+     +4.2 |  25 | [position] Moon below delSco -> Moon 0.4 cubits behind, 0.6 below delSco (morning)
+     -0.4 |   8 | [position] ? 1 cubits betAri -> Moon 0.3 cubits behind, 3.7 below betAri (evening)
+     +2.7 |   8 | [station] Saturn west -> Saturn in Gemini 15°, elongation +110°, computed station 0 d earlier
+     +1.8 |   8 | [position] ? 0.33 cubits in front of etaGem -> Moon 0.5 cubits in front of, 2.7 above etaGem (evening)
+     +2.5 |   9 | [position] ? 2.5 cubits alpGem -> Moon 1.7 cubits in front of, 2.1 below alpGem (evening)
+     -0.8 |   9 | [visibility] Mercury first west Aquarius -> Mercury in Pisces 9°, elongation +13°
+     +1.6 |  12 | [lunar_interval] Moon moonset to sunrise 8 -> 8.5°
+     +0.8 |  13 | [lunar_interval] Moon moonrise to sunset 17.17 -> 14.5°
+     +4.5 |  15 | [position] Moon 0.83 cubits in front of alpVir -> Moon 0.7 cubits in front of, 0.5 above alpVir (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 7 Nov 247 BCE, 6 Dec 247 BCE, 3 Feb 246 BCE):
+     ln L | night | entry -> computed
+     -1.1 |  16 | [position] ? 0.83 cubits above Mars -> Moon 19.2 cubits in front of, 1.0 above Mars (morning)
+     +3.3 |  22 | [position] Moon 0.83 cubits above alpVir -> Moon 1.1 cubits in front of, 0.7 above alpVir (morning)
+     +2.3 |  24 | [position] ? 2.5 cubits alpLib -> Moon 2.2 cubits behind, 1.5 below alpLib (morning)
+     +3.8 |  25 | [position] Moon below delSco -> Moon 0.8 cubits behind, 0.9 below delSco (morning)
+     +0.3 |   8 | [position] ? 1 cubits betAri -> Moon 1.2 cubits behind, 3.2 below betAri (morning)
+     -2.5 |   1 | [station] Saturn west -> Saturn in Aquarius 5°, elongation -14°, computed station 132 d earlier
+     -0.5 |   7 | [position] ? 0.33 cubits in front of etaGem -> Moon 1.9 cubits in front of, 2.5 above etaGem (morning)
+     +3.3 |   9 | [position] ? 2.5 cubits alpGem -> Moon 0.3 cubits in front of, 2.1 below alpGem (evening)
+     +1.2 |   9 | [visibility] Mercury first west Aquarius -> Mercury in Aquarius 28°, elongation +1°
+     +1.5 |  12 | [lunar_interval] Moon moonset to sunrise 8 -> 9.0°
+     +0.8 |  13 | [lunar_interval] Moon moonrise to sunset 17.17 -> 14.5°
+     +4.5 |  15 | [position] Moon 0.83 cubits in front of alpVir -> Moon 0.7 cubits in front of, 0.2 above alpVir (morning)
+
+===== BM 46053: 5 Jun 260 BCE, SE 52, III
+
+   Entry by entry, best month (months beginning 5 Jun 260 BCE, 5 Jul 260 BCE):
+     ln L | night | entry -> computed
+     -1.9 |  24 | [position] ? 1.67 cubits Jupiter -> Saturn 29.2 cubits in front of, 0.4 above Jupiter (morning)
+     +2.0 |  29 | [position] ? 0.33 cubits above alpLeo -> Mercury 0.1 cubits behind, 0.3 above alpLeo (morning)
+     +2.0 |  10 | [not_visible] Venus -> Venus in Gemini 25°, elongation -0°
+     +1.8 |  18 | [sign] Mercury Cancer -> Mercury in Cancer 16°, elongation +13°
+     +3.2 |   5 | [position] Moon 2 cubits in front of alpVir -> Moon 0.9 cubits in front of, 1.7 below alpVir (evening)
+     +2.3 |   8 | [visibility] Mercury/Venus/Jupiter first Leo -> Venus in Cancer 29°, elongation +8°
+     +4.4 |   9 | [position] Moon below alpSco -> Moon 0.4 cubits behind, 0.4 above alpSco (evening)
+     +1.1 |  13 | [lunar_interval] Moon moonset to sunrise 10 -> 12.2°
+     +1.4 |  14 | [lunar_interval] Moon moonrise to sunset 9.67 -> 8.3°
+     +1.5 |  17 | [position] ? 2.5 cubits below betGem -> Mars 0.7 cubits behind, 2.6 below betGem (evening)
+     +2.3 |  23 | [position] Moon in front of etaGem/muGem/etaTau/alpTau/betTau/zetTau -> Moon 0.5 cubits in front of, 0.6 above etaGem (morning)
+     +3.4 |  26 | [position] Moon behind delCnc/theCnc -> Moon 1.0 cubits behind, 1.3 below delCnc (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 10 Jun 57 BCE, 10 Jul 57 BCE):
+     ln L | night | entry -> computed
+     -1.9 |  24 | [position] ? 1.67 cubits Jupiter -> Moon 62.7 cubits behind, 1.8 above Jupiter (evening)
+     +0.5 |  30 | [position] ? 0.33 cubits above alpLeo -> Mercury 0.7 cubits in front of, 0.5 above alpLeo (morning)
+     +2.0 |  17 | [not_visible] Venus -> Venus in Cancer 5°, elongation +0°
+     +1.8 |  20 | [sign] Mercury Cancer -> Mercury in Cancer 14°, elongation +6°
+     +4.4 |   5 | [position] Moon 2 cubits in front of alpVir -> Moon 2.0 cubits in front of, 1.7 below alpVir (evening)
+     +3.0 |   8 | [visibility] Mercury/Venus/Jupiter first Leo -> Venus in Leo 1°, elongation +6°
+     +4.4 |   9 | [position] Moon below alpSco -> Moon 0.2 cubits in front of, 0.5 below alpSco (evening)
+     -1.6 |  13 | [lunar_interval] Moon moonset to sunrise 10 -> 17.9°
+     +1.5 |  14 | [lunar_interval] Moon moonrise to sunset 9.67 -> 8.6°
+     -1.8 |  17 | [position] ? 2.5 cubits below betGem -> Mars 4.2 cubits in front of, 2.7 below betGem (morning)
+     +2.3 |  23 | [position] Moon in front of etaGem/muGem/etaTau/alpTau/betTau/zetTau -> Moon 0.2 cubits in front of, 1.8 above etaGem (morning)
+     +3.4 |  26 | [position] Moon behind delCnc/theCnc -> Moon 0.7 cubits behind, 0.2 below delCnc (morning)
+
+===== BM 34182: 2 Feb 227 BCE, SE 84, XI
+
+   Entry by entry, best month (months beginning 2 Feb 227 BCE):
+     ln L | night | entry -> computed
+     +1.6 |  11 | [position] ? 1 cubits betGem -> Moon 1.6 cubits behind, 0.7 below betGem (evening)
+     +4.4 |  16 | [position] Moon 1 cubits in front of gamVir -> Moon 1.3 cubits in front of, 1.7 below gamVir (morning)
+     +5.5 |  19 | [position] Venus 2 cubits below alpAri -> Venus 0.0 cubits behind, 2.0 below alpAri (evening)
+     +2.9 |  20 | [position] ? 0.67 cubits betSco/delSco -> Moon 0.9 cubits behind, 1.6 below delSco (morning)
+     +3.5 |  21 | [position] Moon 2 cubits in front of theOph -> Moon 1.1 cubits in front of, 1.9 below theOph (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 29 Jan 251 BCE):
+     ln L | night | entry -> computed
+     +1.0 |  10 | [position] ? 1 cubits betGem -> Moon 1.6 cubits behind, 2.9 below betGem (evening)
+     +0.6 |  16 | [position] Moon 1 cubits in front of gamVir -> Moon 1.5 cubits behind, 0.6 above gamVir (morning)
+     +4.4 |  19 | [position] Venus 2 cubits below alpAri -> Venus 0.4 cubits behind, 2.6 below alpAri (evening)
+     +3.7 |  20 | [position] ? 0.67 cubits betSco/delSco -> Moon 0.4 cubits in front of, 0.9 above betSco (morning)
+     +3.5 |  21 | [position] Moon 2 cubits in front of theOph -> Moon 2.9 cubits in front of, 1.8 above theOph (morning)
+
+===== BM 47631: 22 Nov 224 BCE, SE 88, IX
+
+   Entry by entry, best month (months beginning 22 Nov 224 BCE):
+     ln L | night | entry -> computed
+     +1.5 |   5 | [position] ? 0.08 cubits alpLib -> Mars 0.0 cubits in front of, 0.2 above alpLib (morning)
+     +4.0 |   9 | [position] Moon below betAri -> Moon 0.9 cubits in front of, 1.7 below betAri (evening)
+     +1.6 |  13 | [lunar_interval] Moon moonrise to sunset 13 -> 12.6°
+     +2.3 |  13 | [position] Moon behind zetTau -> Moon 3.0 cubits behind, 1.7 above zetTau (evening)
+     -0.2 |  14 | [lunar_interval] Moon sunset to moonrise 2.33 -> 2.0°
+     +3.4 |  25 | [position] Moon behind betSco -> Moon 4.4 cubits behind, 2.3 below betSco (morning)
+     +5.0 |  27 | [position] Moon 1 cubits below Jupiter -> Moon 0.0 cubits behind, 1.0 below Jupiter (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 26 Jun 205 BCE, 22 Nov 205 BCE):
+     ln L | night | entry -> computed
+     -0.1 |   1 | [position] ? 0.08 cubits alpLib -> Venus 0.0 cubits behind, 0.8 above alpLib (morning)
+     +4.2 |   9 | [position] Moon below betAri -> Moon 0.7 cubits in front of, 1.7 below betAri (evening)
+     +1.6 |  13 | [lunar_interval] Moon moonrise to sunset 13 -> 12.6°
+     +2.3 |  13 | [position] Moon behind zetTau -> Moon 2.9 cubits behind, 1.5 above zetTau (evening)
+     -0.2 |  14 | [lunar_interval] Moon sunset to moonrise 2.33 -> 2.6°
+     -3.0 |  25 | [position] Moon behind betSco -> Moon 67.2 cubits in front of, 0.1 above betSco (morning)
+     +2.4 |  28 | [position] Moon 1 cubits below Jupiter -> Moon 2.3 cubits behind, 1.2 below Jupiter (morning)
+
+===== BM 41587: 23 Apr 218 BCE, SE 94, II
+
+   Entry by entry, best month (months beginning 23 Apr 218 BCE):
+     ln L | night | entry -> computed
+     +1.5 |   3 | [position] ? 0.67 cubits gamGem -> Moon 0.3 cubits in front of, 0.7 above gamGem (evening)
+     +2.1 |   6 | [position] Moon 2.5 cubits behind delCnc -> Moon 2.5 cubits behind, 2.0 below delCnc (evening)
+     +5.4 |   6 | [position] Mars 0.5 cubits below gamCnc -> Mars 0.0 cubits behind, 0.6 below gamCnc (morning)
+     +2.6 |   9 | [position] Venus 0.5 cubits above muGem -> Venus 0.0 cubits in front of, 1.0 above muGem (morning)
+     +3.4 |  11 | [position] Moon in front of alpVir -> Moon 2.1 cubits in front of, 1.0 above alpVir (evening)
+     +4.4 |  13 | [position] Moon 1 cubits behind alpLib -> Moon 1.3 cubits behind, 0.9 above alpLib (evening)
+     +1.4 |  13 | [lunar_interval] Moon moonset to sunrise 8 -> 8.9°
+     +3.5 |  14 | [visibility] Jupiter last west -> Jupiter in Taurus 30°, elongation +13°
+
+   Entry by entry, best month of the strongest rival year (months beginning 12 Apr 312 BCE):
+     ln L | night | entry -> computed
+     +1.0 |   3 | [position] ? 0.67 cubits gamGem -> Moon 1.2 cubits in front of, 0.9 above gamGem (evening)
+     -0.2 |   6 | [position] Moon 2.5 cubits behind delCnc -> Moon 4.3 cubits behind, 2.3 below delCnc (evening)
+     +5.5 |   7 | [position] Mars 0.5 cubits below gamCnc -> Mars 0.1 cubits behind, 0.5 below gamCnc (morning)
+     -0.9 |   2 | [position] Venus 0.5 cubits above muGem -> Venus 0.3 cubits behind, 1.9 above muGem (evening)
+     +3.4 |  11 | [position] Moon in front of alpVir -> Moon 1.2 cubits in front of, 0.3 above alpVir (evening)
+     +3.0 |  13 | [position] Moon 1 cubits behind alpLib -> Moon 0.1 cubits in front of, 0.2 above alpLib (evening)
+     +1.2 |  13 | [lunar_interval] Moon moonset to sunrise 8 -> 6.4°
+     -2.1 |  14 | [visibility] Jupiter last west -> Jupiter in Gemini 21°, elongation +43°
+
+===== BM 31730: 25 Apr 210 BCE, SE 102, II
+
+   Entry by entry, best month (months beginning 25 Apr 210 BCE, 24 May 210 BCE):
+     ln L | night | entry -> computed
+     +1.8 |   1 | [month_name] 2 -> Sun at longitude 31°
+     +1.4 |   1 | [lunar_interval] Moon sunset to moonset 21 -> 22.3°
+     +3.9 |   1 | [position] ? 1 cubits Mercury -> Moon 0.3 cubits in front of, 0.5 above Mercury (evening)
+     +1.4 |   2 | [position] Moon above muGem -> Moon 2.2 cubits in front of, 2.3 above muGem (evening)
+     +4.2 |   3 | [position] Moon 3.5 cubits in front of alpGem -> Moon 3.5 cubits in front of, 2.4 below alpGem (evening)
+     +3.9 |   4 | [position] Moon 1.5 cubits below betGem -> Moon 0.5 cubits behind, 0.7 below betGem (evening)
+     +3.9 |   5 | [position] Moon 1.5 cubits above delCnc -> Moon 0.7 cubits in front of, 2.2 above delCnc (evening)
+     +1.3 |   5 | [position] ? 1.17 cubits etaGem -> Venus 0.1 cubits in front of, 1.1 above etaGem (morning)
+     +4.3 |   4 | [visibility] Mercury last west Gemini -> Mercury in Gemini 21°, elongation +14°
+     +4.7 |   4 | [position] Venus 0.83 cubits above delCnc -> Venus 1.1 cubits in front of, 0.9 above delCnc (evening)
+     +2.9 |   8 | [position] Moon 1 cubits behind gamVir -> Moon 0.2 cubits in front of, 0.6 below gamVir (evening)
+     +3.6 |   9 | [position] Moon 1 cubits behind alpVir -> Moon 0.2 cubits behind, 1.0 above alpVir (evening)
+     +3.7 |  13 | [position] Moon 2 cubits below theOph -> Moon 1.0 cubits behind, 1.3 below theOph (evening)
+     +1.4 |  14 | [lunar_interval] Moon moonset to sunrise 0.5 -> 1.9°
+     -2.9 |  15 | [position] Moon 1 cubits behind betCap -> Moon 3.1 cubits in front of, 4.7 below betCap (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 23 Apr 77 BCE, 23 May 77 BCE):
+     ln L | night | entry -> computed
+     +1.8 |   1 | [month_name] 2 -> Sun at longitude 31°
+     -1.1 |   1 | [lunar_interval] Moon sunset to moonset 21 -> 26.8°
+     +1.2 |   1 | [position] ? 1 cubits Mercury -> Moon 1.8 cubits behind, 1.5 above Mercury (evening)
+     +2.5 |   2 | [position] Moon above muGem -> Moon 1.4 cubits in front of, 2.4 above muGem (evening)
+     +3.8 |   3 | [position] Moon 3.5 cubits in front of alpGem -> Moon 2.7 cubits in front of, 2.7 below alpGem (evening)
+     +4.9 |   4 | [position] Moon 1.5 cubits below betGem -> Moon 1.2 cubits behind, 1.5 below betGem (evening)
+     +5.1 |   5 | [position] Moon 1.5 cubits above delCnc -> Moon 0.0 cubits in front of, 1.1 above delCnc (evening)
+     -1.9 |   5 | [position] ? 1.17 cubits etaGem -> Venus 6.9 cubits behind, 2.0 above etaGem (evening)
+     -2.1 |   4 | [visibility] Mercury last west Gemini -> Mercury in Taurus 15°, elongation -21°
+     +5.8 |   4 | [position] Venus 0.83 cubits above delCnc -> Venus 0.3 cubits behind, 0.8 above delCnc (evening)
+     +3.0 |   8 | [position] Moon 1 cubits behind gamVir -> Moon 0.1 cubits in front of, 2.8 below gamVir (evening)
+     +3.6 |   9 | [position] Moon 1 cubits behind alpVir -> Moon 0.2 cubits behind, 1.0 below alpVir (evening)
+     +4.5 |  13 | [position] Moon 2 cubits below theOph -> Moon 1.1 cubits behind, 1.7 below theOph (evening)
+     +1.5 |  14 | [lunar_interval] Moon moonset to sunrise 0.5 -> -0.6°
+     -1.1 |  15 | [position] Moon 1 cubits behind betCap -> Moon 2.8 cubits in front of, 3.9 below betCap (morning)
+
+===== BM 55564: 31 May 208 BCE, SE 104, III
+
+   Entry by entry, best month (months beginning 31 May 208 BCE, 30 Jul 208 BCE):
+     ln L | night | entry -> computed
+     +1.8 |   1 | [month_name] 3 -> Sun at longitude 65°
+     +0.6 |   1 | [lunar_interval] Moon sunset to moonset 17 -> 19.9°
+     -1.8 |   5 | [position] ? 1.5 cubits in front of alpLeo -> Moon 3.7 cubits behind, 0.2 above alpLeo (evening)
+     +4.3 |   7 | [position] Moon 2.5 cubits behind betVir -> Moon 2.5 cubits behind, 0.9 below betVir (evening)
+     +0.4 |  10 | [position] Moon in front of betLib -> Moon 4.2 cubits in front of, 5.8 below betLib (evening)
+     +1.6 |  13 | [position] Moon 1 cubits theOph -> Moon 0.0 cubits behind, 1.8 below theOph (evening)
+     -1.5 |  16 | [position] Moon 1.58 cubits in front of Venus -> Moon 60.8 cubits in front of, 0.0 below Venus (morning)
+     +3.4 |  17 | [position] Moon behind delCap -> Moon 0.6 cubits behind, 0.4 below delCap (morning)
+     +3.7 |  22 | [position] Moon below betAri -> Moon 1.1 cubits behind, 2.4 below betAri (morning)
+     +0.5 |  25 | [position] Moon behind alpTau -> Moon 2.6 cubits behind, 4.5 above alpTau (morning)
+     -1.3 |  27 | [lunar_interval] Moon moonrise to sunrise 12 -> 25.6°
+     +1.2 |   6 | [visibility] Venus first -> Venus in Gemini 5°, elongation -11°
+     +1.6 |   1 | [lunar_interval] Moon sunset to moonset 17 -> 16.3°
+     +2.4 |   3 | [position] Moon 2 cubits in front of alpVir -> Moon 1.9 cubits in front of, 0.6 below alpVir (evening)
+     +2.3 |   6 | [position] Moon 2.5 cubits in front of piSco -> Moon 2.6 cubits in front of, 0.2 below piSco (evening)
+     -1.4 |   9 | [position] Venus 1.5 cubits below betGem -> Venus 0.9 cubits behind, 4.3 below betGem (morning)
+     +2.9 |   9 | [station] Jupiter east -> Jupiter in Aries 21°, elongation -115°, computed station 0 d earlier
+     +4.5 |  16 | [position] Moon below etaPsc -> Moon 0.1 cubits in front of, 1.1 below etaPsc (morning)
+     +1.4 |  21 | [position] ? etaGem -> Moon 0.4 cubits behind, 2.7 above etaGem (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 23 May 351 BCE, 22 Jul 351 BCE):
+     ln L | night | entry -> computed
+     +1.8 |   1 | [month_name] 3 -> Sun at longitude 56°
+     +1.6 |   1 | [lunar_interval] Moon sunset to moonset 17 -> 17.2°
+     -0.5 |   5 | [position] ? 1.5 cubits in front of alpLeo -> Moon 1.9 cubits behind, 2.7 below alpLeo (evening)
+     +3.4 |   7 | [position] Moon 2.5 cubits behind betVir -> Moon 1.5 cubits behind, 2.6 below betVir (evening)
+     +0.4 |  10 | [position] Moon in front of betLib -> Moon 3.5 cubits in front of, 5.0 below betLib (evening)
+     +0.2 |  13 | [position] Moon 1 cubits theOph -> Moon 2.2 cubits behind, 1.3 above theOph (evening)
+     -1.5 |  13 | [position] Moon 1.58 cubits in front of Venus -> Moon 69.8 cubits behind, 0.3 above Venus (evening)
+     +3.4 |  17 | [position] Moon behind delCap -> Moon 3.0 cubits behind, 3.0 above delCap (morning)
+     +3.8 |  22 | [position] Moon below betAri -> Moon 1.0 cubits behind, 3.0 below betAri (morning)
+     +3.4 |  25 | [position] Moon behind alpTau -> Moon 1.1 cubits behind, 1.9 above alpTau (morning)
+     +0.9 |  27 | [lunar_interval] Moon moonrise to sunrise 12 -> 14.3°
+     +1.9 |   9 | [visibility] Venus first -> Venus in Gemini 20°, elongation +8°
+     +1.6 |   1 | [lunar_interval] Moon sunset to moonset 17 -> 17.7°
+     +2.4 |   3 | [position] Moon 2 cubits in front of alpVir -> Moon 1.7 cubits in front of, 0.9 below alpVir (evening)
+     +0.1 |   6 | [position] Moon 2.5 cubits in front of piSco -> Moon 0.8 cubits in front of, 2.0 above piSco (evening)
+     -1.5 |   9 | [position] Venus 1.5 cubits below betGem -> Venus 28.9 cubits behind, 2.3 below betGem (morning)
+     +0.4 |   9 | [station] Jupiter east -> Jupiter in Pisces 27°, elongation -133°, computed station 17 d earlier
+     +4.4 |  16 | [position] Moon below etaPsc -> Moon 0.2 cubits behind, 1.4 below etaPsc (morning)
+     -0.0 |  21 | [position] ? etaGem -> Moon 2.0 cubits in front of, 0.8 below etaGem (morning)
+
+===== BM 36778: 11 Feb 206 BCE, SE 105, XI
+
+   Entry by entry, best month (months beginning 11 Feb 206 BCE):
+     ln L | night | entry -> computed
+     +5.2 |  20 | [position] Moon 2 cubits below theOph -> Moon 0.2 cubits in front of, 1.6 below theOph (morning)
+     +3.9 |  23 | [position] Moon 3 cubits in front of betCap -> Moon 2.3 cubits in front of, 3.4 below betCap (morning)
+     +4.4 |  23 | [position] Moon 2 cubits in front of Mars -> Moon 2.0 cubits in front of, 1.0 below Mars (morning)
+     +4.3 |  25 | [position] Moon 1.5 cubits in front of Venus -> Moon 1.1 cubits in front of, 1.2 below Venus (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 3 Feb 113 BCE):
+     ln L | night | entry -> computed
+     +5.2 |  20 | [position] Moon 2 cubits below theOph -> Moon 0.1 cubits in front of, 1.7 below theOph (morning)
+     +1.6 |  23 | [position] Moon 3 cubits in front of betCap -> Moon 0.9 cubits in front of, 3.3 below betCap (morning)
+     -3.0 |  23 | [position] Moon 2 cubits in front of Mars -> Moon 48.2 cubits in front of, 1.3 below Mars (morning)
+     +4.5 |  25 | [position] Moon 1.5 cubits in front of Venus -> Moon 1.5 cubits in front of, 0.1 above Venus (morning)
+
+===== BM 35682: 9 Jan 203 BCE, SE 108, X
+
+   Entry by entry, best month (months beginning 9 Jan 203 BCE, 7 Feb 203 BCE, 9 Mar 203 BCE):
+     ln L | night | entry -> computed
+     +3.4 |  27 | [position] Moon behind Mercury -> Moon 2.2 cubits behind, 0.7 above Mercury (morning)
+     +1.8 |  30 | [sign] Jupiter Leo -> Jupiter in Leo 28°, elongation -173°
+     +2.3 |   7 | [sign] Venus Pisces -> Venus in Pisces 15°, elongation +46°
+     +2.1 |  30 | [sign] Venus Aries -> Venus in Aries 3°, elongation +41°
+     +2.4 |   3 | [position] ? 1.5 cubits below betTau -> Mars 0.4 cubits in front of, 1.4 below betTau (evening)
+     -1.5 |   4 | [position] Moon behind alpTau -> Moon 16.9 cubits in front of, 4.1 above alpTau (evening)
+     +2.5 |   8 | [position] Moon 0.67 cubits in front of zetTau -> Moon 0.7 cubits in front of, 1.0 above zetTau (evening)
+     +3.2 |   8 | [position] Moon 0.67 cubits below Mars -> Moon 0.3 cubits in front of, 1.0 below Mars (evening)
+     +2.9 |  11 | [position] ? 1 cubits delCnc -> Moon 1.3 cubits in front of, 1.6 below delCnc (evening)
+     +3.0 |  13 | [position] Moon 0.5 cubits in front of rhoLeo -> Moon 0.2 cubits in front of, 2.2 below rhoLeo (evening)
+     -1.5 |  16 | [position] Moon behind gamVir -> Moon 7.4 cubits behind, 3.5 below gamVir (morning)
+     -1.9 |  26 | [position] ? 3 cubits betCap -> Moon 14.0 cubits behind, 0.3 below betCap (morning)
+     +2.1 |  30 | [sign] Saturn Cancer -> Saturn in Cancer 28°, elongation +128°
+     +0.6 |  28 | [position] Moon 3 cubits in front of betAri -> Moon 3.7 cubits in front of, 2.0 below betAri (evening)
+
+   Entry by entry, best month of the strongest rival year (months beginning 8 Jan 713 BCE, 6 Feb 713 BCE, 6 Mar 713 BCE):
+     ln L | night | entry -> computed
+     +3.4 |  27 | [position] Moon behind Mercury -> Moon 1.9 cubits behind, 1.5 below Mercury (morning)
+     +1.3 |  30 | [sign] Jupiter Leo -> Jupiter in Leo 29°, elongation -175°
+     +2.1 |   4 | [sign] Venus Pisces -> Venus in Pisces 15°, elongation +47°
+     +2.4 |  30 | [sign] Venus Aries -> Venus in Aries 8°, elongation +44°
+     -1.9 |   3 | [position] ? 1.5 cubits below betTau -> Moon 22.4 cubits in front of, 3.2 below betTau (evening)
+     -1.5 |   4 | [position] Moon behind alpTau -> Moon 10.9 cubits in front of, 2.1 above alpTau (evening)
+     +2.3 |   7 | [position] Moon 0.67 cubits in front of zetTau -> Moon 1.0 cubits in front of, 2.1 above zetTau (evening)
+     +0.6 |   4 | [position] Moon 0.67 cubits below Mars -> Moon 2.6 cubits behind, 0.4 below Mars (evening)
+     +2.9 |  11 | [position] ? 1 cubits delCnc -> Moon 0.9 cubits behind, 2.2 above delCnc (evening)
+     +3.2 |  13 | [position] Moon 0.5 cubits in front of rhoLeo -> Moon 0.4 cubits in front of, 2.2 above rhoLeo (evening)
+     +3.2 |  16 | [position] Moon behind gamVir -> Moon 3.7 cubits behind, 0.4 below gamVir (morning)
+     -1.9 |  26 | [position] ? 3 cubits betCap -> Moon 15.7 cubits behind, 4.7 below betCap (morning)
+     -2.8 |  30 | [sign] Saturn Cancer -> Saturn in Pisces 28°, elongation +6°
+     -1.9 |   1 | [position] Moon 3 cubits in front of betAri -> Moon 3.1 cubits in front of, 4.7 below betAri (evening)
+
+===== BM 33887: 17 Feb 193 BCE, SE 118, XII
+
+   Entry by entry, best month (months beginning 18 Jan 193 BCE, 17 Feb 193 BCE):
+     ln L | night | entry -> computed
+     +1.6 |   1 | [month_name] 12 -> Sun at longitude 325°
+     +4.9 |   8 | [position] Venus 1.5 cubits above delCap -> Venus 0.2 cubits in front of, 1.1 above delCap (morning)
+     +3.5 |   9 | [position] Moon 2 cubits below alpGem -> Moon 1.0 cubits in front of, 3.0 below alpGem (evening)
+     +4.5 |   9 | [position] Moon 0.67 cubits in front of Jupiter -> Moon 0.6 cubits in front of, 1.3 above Jupiter (evening)
+     +2.0 |  16 | [position] Mars 1.5 cubits below Saturn -> Mars 0.2 cubits behind, 0.5 below Saturn (morning)
+     +1.8 |   1 | [month_name] 11 -> Sun at longitude 295°
+     -1.5 |  28 | [position] Mars 1 cubits above Venus -> Mars 22.8 cubits in front of, 0.0 above Venus (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 23 Jan 264 BCE, 21 Feb 264 BCE, 17 Sep 264 BCE):
+     ln L | night | entry -> computed
+     +1.6 |   1 | [month_name] 12 -> Sun at longitude 329°
+     -3.0 |   8 | [position] Venus 1.5 cubits above delCap -> Venus 38.6 cubits behind, 1.5 above delCap (morning)
+     +4.6 |   9 | [position] Moon 2 cubits below alpGem -> Moon 0.6 cubits behind, 2.2 below alpGem (evening)
+     +3.8 |   9 | [position] Moon 0.67 cubits in front of Jupiter -> Moon 1.4 cubits in front of, 2.0 above Jupiter (evening)
+     -2.6 |  16 | [position] Mars 1.5 cubits below Saturn -> Mars 2.5 cubits in front of, 0.4 above Saturn (morning)
+     +1.8 |   1 | [month_name] 11 -> Sun at longitude 300°
+     -1.5 |  28 | [position] Mars 1 cubits above Venus -> Mars 27.4 cubits in front of, 0.8 below Venus (morning)
+
+===== BM 35126: 18 Jun 188 BCE, SE 124, III
+
+   Entry by entry, best month (months beginning 18 Jun 188 BCE):
+     ln L | night | entry -> computed
+     +1.9 |   3 | [position] Moon 4 cubits below theLeo -> Moon 0.3 cubits behind, 5.4 below theLeo (evening)
+     +3.6 |  10 | [position] Moon 0.5 cubits below alpSco -> Moon 0.3 cubits behind, 0.6 below alpSco (evening)
+     +3.4 |  12 | [position] Mercury 2.5 cubits behind Venus -> Mercury 2.5 cubits behind, 0.2 above Venus (morning)
+     -1.2 |  14 | [position] ? 0.5 cubits alpLeo -> Mercury 2.7 cubits in front of, 0.5 above alpLeo (morning)
+     +1.5 |  14 | [lunar_interval] Moon moonset to sunrise 3 -> 4.0°
+     +3.4 |  16 | [position] Moon behind delCap -> Moon 2.2 cubits behind, 0.9 above delCap (morning)
+     +1.6 |  20 | [position] ? 0.67 cubits gamCap/delCap -> Saturn 0.0 cubits in front of, 0.6 above delCap (morning)
+     +1.5 |  23 | [position] Moon 1.5 cubits in front of alpTau -> Moon 1.6 cubits in front of, 4.6 above alpTau (morning)
+     +2.9 |  26 | [position] Moon 2.5 cubits below alpGem -> Moon 0.3 cubits in front of, 3.3 below alpGem (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 18 Jun 321 BCE):
+     ln L | night | entry -> computed
+     +2.8 |   3 | [position] Moon 4 cubits below theLeo -> Moon 0.3 cubits in front of, 3.2 below theLeo (evening)
+     +2.6 |  10 | [position] Moon 0.5 cubits below alpSco -> Moon 0.7 cubits in front of, 0.1 below alpSco (evening)
+     +3.0 |   6 | [position] Mercury 2.5 cubits behind Venus -> Mercury 2.5 cubits behind, 0.1 above Venus (evening)
+     +1.3 |  14 | [position] ? 0.5 cubits alpLeo -> Saturn 0.7 cubits in front of, 0.3 above alpLeo (morning)
+     -1.3 |  14 | [lunar_interval] Moon moonset to sunrise 3 -> 9.4°
+     +3.4 |  16 | [position] Moon behind delCap -> Moon 1.9 cubits behind, 1.0 below delCap (morning)
+     -1.9 |  20 | [position] ? 0.67 cubits gamCap/delCap -> Moon 26.7 cubits behind, 0.9 above delCap (morning)
+     +4.5 |  23 | [position] Moon 1.5 cubits in front of alpTau -> Moon 1.5 cubits in front of, 3.9 above alpTau (morning)
+     +3.7 |  26 | [position] Moon 2.5 cubits below alpGem -> Moon 0.5 cubits in front of, 2.4 below alpGem (morning)
+
+===== BM 32309: 16 Jul 185 BCE, SE 127, IV
+
+   Entry by entry, best month (months beginning 16 Jul 185 BCE):
+     ln L | night | entry -> computed
+     +3.4 |   3 | [position] Moon in front of alpVir -> Moon 2.5 cubits in front of, 1.6 below alpVir (evening)
+     +4.0 |   5 | [position] Moon below alpLib -> Moon 0.9 cubits behind, 2.1 below alpLib (evening)
+     +4.5 |   6 | [position] Moon 1 cubits in front of betSco -> Moon 1.0 cubits in front of, 1.9 below betSco (evening)
+     +4.2 |   8 | [position] Moon 2.5 cubits behind theOph -> Moon 2.9 cubits behind, 0.3 above theOph (evening)
+     -3.0 |  10 | [position] Moon betCap -> Moon 4.6 cubits in front of, 1.5 below betCap (evening)
+     +1.6 |  12 | [lunar_interval] Moon moonset to sunrise 6.83 -> 6.9°
+     +4.2 |  13 | [position] Moon 3 cubits behind delCap -> Moon 3.3 cubits behind, 2.7 above delCap (evening)
+     +4.3 |  14 | [position] Mars above etaGem -> Mars 0.1 cubits behind, 0.5 above etaGem (morning)
+     +1.6 |  15 | [position] Moon 1 cubits in front of Saturn -> Moon 1.7 cubits in front of, 3.1 above Saturn (morning)
+     +3.5 |  16 | [position] Mars above muGem -> Mars 0.1 cubits in front of, 0.4 above muGem (morning)
+     +0.1 |  18 | [position] ? 3 cubits betAri -> Moon 0.1 cubits in front of, 2.1 below betAri (morning)
+     +0.5 |  19 | [position] ? 3 cubits alpAri -> Moon 3.7 cubits behind, 3.1 below alpAri (morning)
+     +3.5 |  22 | [position] Moon above betTau/zetTau -> Moon 0.6 cubits in front of, 1.1 above zetTau (morning)
+     +3.4 |  23 | [position] ? 3 cubits above gamGem -> Moon 1.1 cubits in front of, 2.6 above gamGem (morning)
+     +2.5 |  24 | [position] Moon below alpGem/betGem -> Moon 1.5 cubits in front of, 4.0 below betGem (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 17 Jul 706 BCE):
+     ln L | night | entry -> computed
+     +3.4 |   3 | [position] Moon in front of alpVir -> Moon 2.2 cubits in front of, 1.7 below alpVir (evening)
+     +3.8 |   5 | [position] Moon below alpLib -> Moon 1.1 cubits behind, 2.2 below alpLib (evening)
+     +4.3 |   6 | [position] Moon 1 cubits in front of betSco -> Moon 0.6 cubits in front of, 2.1 below betSco (evening)
+     +2.7 |   8 | [position] Moon 2.5 cubits behind theOph -> Moon 3.9 cubits behind, 0.2 above theOph (evening)
+     +1.6 |  10 | [position] Moon betCap -> Moon 2.7 cubits in front of, 1.5 below betCap (evening)
+     -0.2 |  12 | [lunar_interval] Moon moonset to sunrise 6.83 -> 2.7°
+     +0.1 |  13 | [position] Moon 3 cubits behind delCap -> Moon 6.6 cubits behind, 2.7 above delCap (evening)
+     +4.2 |  14 | [position] Mars above etaGem -> Mars 0.3 cubits behind, 0.4 above etaGem (morning)
+     -3.0 |  22 | [position] Moon 1 cubits in front of Saturn -> Moon 16.6 cubits in front of, 0.2 below Saturn (morning)
+     +3.4 |  16 | [position] Mars above muGem -> Mars 0.0 cubits behind, 0.4 above muGem (morning)
+     -0.2 |  17 | [position] ? 3 cubits betAri -> Moon 1.1 cubits in front of, 2.0 below betAri (morning)
+     +0.8 |  18 | [position] ? 3 cubits alpAri -> Moon 2.7 cubits behind, 2.9 below alpAri (morning)
+     +0.3 |  22 | [position] Moon above betTau/zetTau -> Moon 3.2 cubits behind, 0.9 above zetTau (morning)
+     +2.5 |  23 | [position] ? 3 cubits above gamGem -> Mars 0.2 cubits behind, 3.1 above gamGem (morning)
+     +2.4 |  24 | [position] Moon below alpGem/betGem -> Moon 1.5 cubits behind, 4.0 below betGem (morning)
+
+===== BM 42818: 5 Jul 184 BCE, SE 128, IV
+
+   Entry by entry, best month (months beginning 5 Jul 184 BCE):
+     ln L | night | entry -> computed
+     -0.0 |   3 | [position] ? below betGem -> Mercury 0.0 cubits in front of, 3.2 below betGem (morning)
+     +1.4 |   4 | [position] Moon 1.5 cubits behind Mars -> Moon 1.7 cubits behind, 2.5 below Mars (evening)
+     +3.3 |  10 | [position] Venus 2 cubits below etaGem -> Venus 0.0 cubits behind, 1.4 below etaGem (evening)
+     +5.7 |  12 | [position] Moon 0.5 cubits below betCap -> Moon 0.2 cubits in front of, 0.6 below betCap (evening)
+
+   Entry by entry, best month of the strongest rival year (months beginning 5 Jul 165 BCE):
+     ln L | night | entry -> computed
+     -0.3 |   3 | [position] ? below betGem -> Mercury 0.8 cubits behind, 4.3 below betGem (evening)
+     +1.4 |   6 | [position] Moon 1.5 cubits behind Mars -> Moon 1.3 cubits behind, 1.0 below Mars (evening)
+     -1.5 |  11 | [position] Venus 2 cubits below etaGem -> Venus 27.9 cubits behind, 2.0 below etaGem (morning)
+     +5.8 |  12 | [position] Moon 0.5 cubits below betCap -> Moon 0.0 cubits behind, 0.5 below betCap (evening)
+
+===== BM 35416: 5 Apr 173 BCE, SE 139, I–II
+
+   Entry by entry, best month (months beginning 5 Apr 173 BCE, 4 May 173 BCE, 1 Aug 173 BCE, 31 Aug 173 BCE):
+     ln L | night | entry -> computed
+     +3.2 |  11 | [position] Moon in front of gamVir -> Moon 3.2 cubits in front of, 0.0 above gamVir (evening)
+     +1.6 |  14 | [lunar_interval] Moon moonset to sunrise 4 -> 4.8°
+     +2.9 |  15 | [position] ? 0.25 cubits betSco/delSco -> Moon 0.5 cubits in front of, 0.5 below delSco (morning)
+     +1.6 |  15 | [lunar_interval] Moon sunrise to moonset 4 -> 3.3°
+     +1.6 |  16 | [lunar_interval] Moon sunset to moonrise 16.5 -> 16.8°
+     +4.3 |  21 | [position] Moon 2 cubits behind delCap -> Moon 2.3 cubits behind, 1.6 below delCap (morning)
+     +2.2 |  24 | [position] Moon 2 cubits in front of Jupiter -> Moon 2.6 cubits in front of, 1.0 below Jupiter (morning)
+     +0.9 |   1 | [sign] Venus Taurus -> Venus in Taurus 28°, elongation +40°
+     +2.3 |  28 | [sign] Venus Gemini -> Venus in Gemini 28°, elongation +44°
+     +0.4 |  30 | [visibility] Mercury last east -> Mercury in Taurus 1°, elongation -14°
+     +3.2 |   4 | [position] Moon behind betGem -> Moon 1.8 cubits behind, 0.8 below betGem (evening)
+     +4.5 |   4 | [position] ? 1 cubits Venus -> Moon 0.1 cubits in front of, 0.9 above Venus (evening)
+     +3.6 |   5 | [position] Moon above gamCnc/delCnc/etaCnc/theCnc -> Moon 0.5 cubits behind, 2.2 above delCnc (evening)
+     +3.4 |   6 | [position] Moon behind epsLeo -> Moon 0.5 cubits behind, 2.1 below epsLeo (evening)
+     +3.1 |   9 | [position] Moon 1 cubits behind betVir -> Moon 0.8 cubits behind, 1.1 above betVir (evening)
+     +1.7 |  11 | [position] ? 1.5 cubits alpVir -> Moon 0.1 cubits behind, 1.3 above alpVir (evening)
+     -2.1 |  17 | [position] Moon 2.5 cubits below alpAri -> Moon 1.8 cubits in front of, 4.4 below alpAri (morning)
+     +0.4 |  23 | [position] Moon 1 cubits below alpGem -> Moon 0.2 cubits behind, 2.2 below alpGem (morning)
+     -1.4 |  27 | [position] Moon 1 cubits below alpLeo -> Moon 3.9 cubits behind, 1.6 above alpLeo (morning)
+     +1.1 |   9 | [position] Moon 3 cubits behind betCap -> Moon 2.6 cubits behind, 4.8 below betCap (evening)
+     +0.8 |  15 | [position] Moon 1.5 cubits behind alpAri -> Moon 1.7 cubits behind, 4.0 below alpAri (morning)
+     +3.7 |  18 | [position] Moon below betTau/zetTau -> Moon 0.4 cubits in front of, 0.5 below betTau (morning)
+     -2.2 |   1 | [not_visible] Saturn -> Saturn in Leo 18°, elongation -22°
+     +1.3 |  20 | [not_visible] Mars -> Mars in Virgo 29°, elongation -0°
+
+   Entry by entry, best month of the strongest rival year (months beginning 30 Mar 376 BCE, 29 Apr 376 BCE, 27 Jul 376 BCE, 26 Aug 376 BCE):
+     ln L | night | entry -> computed
+     +3.2 |  11 | [position] Moon in front of gamVir -> Moon 2.4 cubits in front of, 1.2 below gamVir (evening)
+     +1.6 |  14 | [lunar_interval] Moon moonset to sunrise 4 -> 4.6°
+     +1.7 |  15 | [position] ? 0.25 cubits betSco/delSco -> Moon 0.8 cubits in front of, 1.4 below delSco (morning)
+     +1.6 |  15 | [lunar_interval] Moon sunrise to moonset 4 -> 3.3°
+     -0.1 |  16 | [lunar_interval] Moon sunset to moonrise 16.5 -> 20.5°
+     +3.4 |  21 | [position] Moon 2 cubits behind delCap -> Moon 1.0 cubits behind, 1.0 below delCap (morning)
+     +0.9 |  21 | [position] Moon 2 cubits in front of Jupiter -> Moon 3.3 cubits in front of, 1.6 below Jupiter (morning)
+     +1.5 |   1 | [sign] Venus Taurus -> Venus in Taurus 25°, elongation +42°
+     +2.4 |  28 | [sign] Venus Gemini -> Venus in Gemini 25°, elongation +45°
+     +1.0 |  22 | [visibility] Mercury last east -> Mercury in Aries 21°, elongation -13°
+     +3.2 |   4 | [position] Moon behind betGem -> Moon 2.9 cubits behind, 0.9 below betGem (evening)
+     +1.0 |   4 | [position] ? 1 cubits Venus -> Moon 2.5 cubits behind, 0.7 above Venus (evening)
+     +2.1 |   5 | [position] Moon above gamCnc/delCnc/etaCnc/theCnc -> Moon 1.6 cubits behind, 1.8 above delCnc (evening)
+     +3.4 |   6 | [position] Moon behind epsLeo -> Moon 1.6 cubits behind, 2.8 below epsLeo (evening)
+     +2.5 |   9 | [position] Moon 1 cubits behind betVir -> Moon 1.7 cubits behind, 0.1 below betVir (evening)
+     +0.3 |  11 | [position] ? 1.5 cubits alpVir -> Moon 0.7 cubits behind, 0.0 above alpVir (evening)
+     -0.4 |  17 | [position] Moon 2.5 cubits below alpAri -> Moon 1.9 cubits in front of, 3.3 below alpAri (morning)
+     -0.1 |  23 | [position] Moon 1 cubits below alpGem -> Moon 1.1 cubits behind, 2.3 below alpGem (morning)
+     -1.3 |  27 | [position] Moon 1 cubits below alpLeo -> Moon 4.7 cubits behind, 0.6 above alpLeo (morning)
+     -0.2 |   9 | [position] Moon 3 cubits behind betCap -> Moon 1.6 cubits behind, 4.5 below betCap (evening)
+     +3.8 |  15 | [position] Moon 1.5 cubits behind alpAri -> Moon 1.6 cubits behind, 3.0 below alpAri (morning)
+     +3.7 |  18 | [position] Moon below betTau/zetTau -> Moon 0.2 cubits behind, 0.0 below betTau (morning)
+     +1.8 |  21 | [not_visible] Saturn -> Saturn in Virgo 26°, elongation +0°
+     +0.7 |  30 | [not_visible] Mars -> Mars in Libra 17°, elongation +12°
+
+===== BM 47878: 31 Mar 167 BCE, SE 145, I
+
+   Entry by entry, best month (months beginning 31 Mar 167 BCE):
+     ln L | night | entry -> computed
+     +5.5 |   3 | [position] Mars 1 cubits above alpLeo -> Mars 0.4 cubits in front of, 1.0 above alpLeo (morning)
+     +4.9 |   5 | [visibility] Venus first west Aries -> Venus in Aries 23°, elongation +6°
+     +2.2 |   8 | [position] Moon 2.17 cubits in front of Mars -> Moon 1.6 cubits in front of, 2.8 below Mars (evening)
+     +2.9 |  12 | [position] ? 1.5 cubits alpVir/betVir/gamVir -> Moon 1.0 cubits behind, 1.5 below alpVir (evening)
+     +1.2 |  14 | [lunar_interval] Moon sunset to moonrise 4.5 -> 6.4°
+     +2.5 |  19 | [position] Moon 2 cubits below betCap -> Moon 2.1 cubits behind, 1.4 below betCap (morning)
+     +0.9 |  27 | [lunar_interval] Moon moonrise to sunrise 13 -> 15.4°
+     +2.4 |  30 | [sign] Mars Leo -> Mars in Leo 13°, elongation +93°
+     -2.0 |  30 | [not_visible] Mercury -> Mercury in Aries 16°, elongation -24°
+
+   Entry by entry, best month of the strongest rival year (months beginning 17 Mar 372 BCE):
+     ln L | night | entry -> computed
+     +5.0 |   3 | [position] Mars 1 cubits above alpLeo -> Mars 0.5 cubits in front of, 1.2 above alpLeo (morning)
+     -1.2 |   5 | [visibility] Venus first west Aries -> Venus in Pisces 5°, elongation -30°
+     -0.2 |   8 | [position] Moon 2.17 cubits in front of Mars -> Moon 0.0 cubits behind, 2.8 below Mars (evening)
+     +2.9 |  12 | [position] ? 1.5 cubits alpVir/betVir/gamVir -> Moon 1.1 cubits behind, 1.5 below alpVir (evening)
+     -2.3 |  14 | [lunar_interval] Moon sunset to moonrise 4.5 -> 16.3°
+     +3.0 |  19 | [position] Moon 2 cubits below betCap -> Moon 2.2 cubits in front of, 2.2 below betCap (morning)
+     +1.6 |  27 | [lunar_interval] Moon moonrise to sunrise 13 -> 12.3°
+     +2.4 |  30 | [sign] Mars Leo -> Mars in Leo 10°, elongation +101°
+     +0.6 |  30 | [not_visible] Mercury -> Mercury in Taurus 1°, elongation +1°
+
+===== BM 35105: 1 Apr 159 BCE, SE 153, I
+
+   Entry by entry, best month (months beginning 1 Apr 159 BCE, 25 Sep 159 BCE):
+     ln L | night | entry -> computed
+     +2.5 |   4 | [position] ? 1 cubits gamGem -> Moon 1.5 cubits behind, 2.1 above gamGem (evening)
+     +1.8 |   8 | [position] Mars above alpAri/betAri/etaTau/alpTau/betTau/zetTau/etaGem/muGem/eta -> Mars 0.2 cubits behind, 0.4 above delCap (morning)
+     +2.1 |  11 | [position] Moon 1.5 cubits above alpVir -> Moon 0.3 cubits in front of, 2.9 above alpVir (evening)
+     +4.2 |  12 | [position] Moon 3.5 cubits in front of alpLib -> Moon 3.4 cubits in front of, 1.9 above alpLib (evening)
+     +1.6 |  12 | [lunar_interval] Moon sunrise to moonset 1.33 -> 0.8°
+     +3.4 |  15 | [position] Moon behind theOph -> Moon 0.5 cubits behind, 1.9 above theOph (morning)
+     +3.0 |  20 | [position] Moon behind betCap/gamCap/delCap -> Moon 0.4 cubits behind, 0.0 below delCap (morning)
+     +2.4 |  23 | [sign] Jupiter Gemini -> Jupiter in Gemini 15°, elongation -131°
+     +2.3 |   1 | [sign] Venus Scorpius -> Venus in Scorpius 20°, elongation +46°
+
+   Entry by entry, best month of the strongest rival year (months beginning 30 Oct 230 BCE, 26 Mar 229 BCE):
+     ln L | night | entry -> computed
+     +0.7 |   4 | [position] ? 1 cubits gamGem -> Jupiter 0.6 cubits behind, 3.1 above gamGem (evening)
+     -3.0 |   8 | [position] Mars above alpAri/betAri/etaTau/alpTau/betTau/zetTau/etaGem/muGem/eta -> Mars 31.3 cubits behind, 1.7 above muGem (morning)
+     +4.6 |  11 | [position] Moon 1.5 cubits above alpVir -> Moon 1.0 cubits in front of, 1.7 above alpVir (evening)
+     +4.1 |  12 | [position] Moon 3.5 cubits in front of alpLib -> Moon 3.8 cubits in front of, 0.0 below alpLib (evening)
+     +0.9 |  12 | [lunar_interval] Moon sunrise to moonset 1.33 -> -1.1°
+     +3.4 |  15 | [position] Moon behind theOph -> Moon 1.3 cubits behind, 1.2 below theOph (morning)
+     +2.0 |  20 | [position] Moon behind betCap/gamCap/delCap -> Moon 3.3 cubits behind, 1.6 below gamCap (morning)
+     +2.4 |  30 | [sign] Jupiter Gemini -> Jupiter in Gemini 17°, elongation -172°
+     +2.4 |   5 | [sign] Venus Scorpius -> Venus in Scorpius 15°, elongation +2°
+
+===== BM 35479: 6 Jul 157 BCE, SE 155, IV
+
+   Entry by entry, best month (months beginning 6 Jun 157 BCE, 6 Jul 157 BCE, 4 Aug 157 BCE):
+     ln L | night | entry -> computed
+     -1.5 |  22 | [position] ? behind alpAri -> Moon 0.3 cubits in front of, 6.4 below alpAri (evening)
+     +1.6 |   4 | [position] Moon above gamVir -> Moon 1.7 cubits in front of, 0.6 above gamVir (evening)
+     +0.6 |  30 | [sign] Venus/Mars/Jupiter Taurus -> Mars in Taurus 8°, elongation -95°
+     -1.8 |  29 | [visibility] Jupiter last west -> Jupiter in Leo 2°, elongation -11°
+     +0.7 |   1 | [lunar_interval] Moon sunset to moonset 10 -> 12.8°
+     +4.2 |   4 | [position] Moon 3 cubits behind alpVir -> Moon 3.2 cubits behind, 2.3 above alpVir (evening)
+     +4.2 |   6 | [position] Moon 2 cubits in front of betSco -> Moon 1.6 cubits in front of, 0.0 above betSco (evening)
+     -1.2 |  13 | [lunar_interval] Moon moonrise to sunset 13 -> 6.9°
+     +4.5 |  13 | [position] Moon 1.5 cubits in front of Saturn -> Moon 1.4 cubits in front of, 1.7 below Saturn (evening)
+     +0.5 |  17 | [position] Moon behind etaPsc -> Moon 2.4 cubits behind, 4.2 below etaPsc (morning)
+     +5.4 |  19 | [position] Moon 1.5 cubits in front of etaTau -> Moon 1.5 cubits in front of, 2.8 below etaTau (morning)
+     +4.5 |  21 | [position] ? 1 cubits betTau -> Moon 0.9 cubits in front of, 2.5 below betTau (morning)
+     +5.1 |  24 | [position] ? 1.5 cubits behind betGem -> Moon 1.6 cubits behind, 1.7 below betGem (morning)
+     +3.6 |  26 | [position] Moon 4 cubits above Venus -> Moon 0.2 cubits in front of, 4.1 above Venus (morning)
+     +2.4 |   3 | [visibility] Mercury first west Virgo -> Mercury in Virgo 3°, elongation +18°
+
+   Entry by entry, best month of the strongest rival year (months beginning 8 May 697 BCE, 7 Jun 697 BCE, 6 Jul 697 BCE, 4 Aug 697 BCE):
+     ln L | night | entry -> computed
+     -1.5 |  24 | [position] ? behind alpAri -> Moon 1.4 cubits behind, 6.6 below alpAri (evening)
+     +3.0 |   6 | [position] Moon above gamVir -> Moon 0.9 cubits behind, 0.8 above gamVir (evening)
+     -1.4 |   1 | [sign] Venus/Mars/Jupiter Taurus -> Venus in Gemini 7°, elongation -42°
+     -2.1 |  29 | [visibility] Jupiter last west -> Jupiter in Capricorn 5°, elongation +140°
+     +1.2 |   1 | [lunar_interval] Moon sunset to moonset 10 -> 11.8°
+     +2.7 |   4 | [position] Moon 3 cubits behind alpVir -> Moon 4.5 cubits behind, 2.5 above alpVir (evening)
+     +1.7 |   6 | [position] Moon 2 cubits in front of betSco -> Moon 0.2 cubits in front of, 0.3 above betSco (evening)
+     +0.0 |  13 | [lunar_interval] Moon moonrise to sunset 13 -> 9.2°
+     -3.0 |  13 | [position] Moon 1.5 cubits in front of Saturn -> Moon 49.0 cubits behind, 3.4 below Saturn (evening)
+     +0.5 |  17 | [position] Moon behind etaPsc -> Moon 2.7 cubits behind, 4.5 below etaPsc (morning)
+     +4.8 |  19 | [position] Moon 1.5 cubits in front of etaTau -> Moon 1.3 cubits in front of, 3.2 below etaTau (morning)
+     +4.1 |  21 | [position] ? 1 cubits betTau -> Moon 0.6 cubits in front of, 3.0 below betTau (morning)
+     +5.0 |  24 | [position] ? 1.5 cubits behind betGem -> Moon 1.9 cubits behind, 2.1 below betGem (morning)
+     +0.3 |  27 | [position] Moon 4 cubits above Venus -> Moon 0.5 cubits behind, 1.6 above Venus (morning)
+     +3.5 |   8 | [visibility] Mercury first west Virgo -> Mercury in Virgo 7°, elongation +13°
+
+===== BM 35819: 15 Nov 142 BCE, SE 170, VIII
+
+   Entry by entry, best month (months beginning 15 Nov 142 BCE, 15 Dec 142 BCE):
+     ln L | night | entry -> computed
+     +0.5 |  17 | [position] Moon in front of gamCnc/delCnc -> Moon 1.0 cubits in front of, 0.9 below delCnc (morning)
+     +3.4 |  20 | [position] Moon behind theLeo -> Moon 3.2 cubits behind, 3.5 below theLeo (morning)
+     +3.8 |  26 | [position] Moon 4.5 cubits above alpSco -> Moon 1.2 cubits behind, 4.0 above alpSco (morning)
+     +2.4 |  30 | [sign] Jupiter Scorpius -> Jupiter in Scorpius 15°, elongation -40°
+     +2.4 |   8 | [sign] Venus Sagittarius -> Venus in Sagittarius 15°, elongation +13°
+     +4.0 |   2 | [position] Moon 2 cubits in front of gamCap -> Moon 1.4 cubits in front of, 1.0 above gamCap (evening)
+     +4.6 |   8 | [position] Jupiter 2 cubits above alpSco -> Jupiter 0.7 cubits behind, 2.3 above alpSco (evening)
+
+   Entry by entry, best month of the strongest rival year (months beginning 10 Nov 71 BCE, 10 Dec 71 BCE):
+     ln L | night | entry -> computed
+     +0.5 |  17 | [position] Moon in front of gamCnc/delCnc -> Moon 3.1 cubits in front of, 2.4 below delCnc (morning)
+     +0.5 |  20 | [position] Moon behind theLeo -> Moon 1.1 cubits behind, 6.2 below theLeo (morning)
+     +3.3 |  26 | [position] Moon 4.5 cubits above alpSco -> Moon 0.5 cubits in front of, 3.0 above alpSco (morning)
+     +2.4 |  30 | [sign] Jupiter Scorpius -> Jupiter in Scorpius 10°, elongation -40°
+     +2.4 |   1 | [sign] Venus Sagittarius -> Venus in Sagittarius 12°, elongation +22°
+     +4.2 |   2 | [position] Moon 2 cubits in front of gamCap -> Moon 2.5 cubits in front of, 3.0 above gamCap (evening)
+     +2.6 |   8 | [position] Jupiter 2 cubits above alpSco -> Jupiter 1.6 cubits in front of, 2.3 above alpSco (morning)
+
+===== BM 46007: 14 Oct 139 BCE, SE 173, VII
+
+   Entry by entry, best month (months beginning 14 Oct 139 BCE):
+     ln L | night | entry -> computed
+     -0.5 |  11 | [position] ? 2.5 cubits behind Venus -> Mercury 2.4 cubits behind, 0.1 below Venus (evening)
+     -0.6 |  14 | [lunar_interval] Moon sunrise to moonset 12 -> 10.3°
+     +4.1 |  18 | [position] Moon 2.5 cubits below betGem -> Moon 1.0 cubits behind, 1.9 below betGem (morning)
+     +3.1 |  19 | [position] Moon 0.5 cubits above delCnc -> Moon 0.3 cubits in front of, 1.4 above delCnc (morning)
+     +5.6 |  21 | [position] Moon 1 cubits behind alpLeo -> Moon 1.2 cubits behind, 1.9 above alpLeo (morning)
+     -3.0 |  24 | [position] Moon behind alpVir -> Moon 5.0 cubits in front of, 3.1 above alpVir (morning)
+     -0.2 |  25 | [position] ? 3 cubits betLib -> Mercury 1.1 cubits behind, 2.8 below betLib (morning)
+     +3.4 |  26 | [position] Moon in front of alpLib -> Moon 1.8 cubits in front of, 1.4 above alpLib (morning)
+     +0.3 |  27 | [lunar_interval] Moon moonrise to sunrise 20 -> 23.4°
+     +1.3 |  30 | [not_visible] Mars -> Mars in Scorpius 23°, elongation +1°
+
+   Entry by entry, best month of the strongest rival year (months beginning 13 Oct 299 BCE):
+     ln L | night | entry -> computed
+     -1.9 |  16 | [position] ? 2.5 cubits behind Venus -> Mars 5.6 cubits behind, 0.5 below Venus (morning)
+     -0.7 |  14 | [lunar_interval] Moon sunrise to moonset 12 -> 9.8°
+     +5.2 |  18 | [position] Moon 2.5 cubits below betGem -> Moon 0.5 cubits behind, 2.5 below betGem (morning)
+     +4.3 |  19 | [position] Moon 0.5 cubits above delCnc -> Moon 0.7 cubits in front of, 0.1 below delCnc (morning)
+     +0.3 |  21 | [position] Moon 1 cubits behind alpLeo -> Moon 1.2 cubits behind, 1.3 below alpLeo (morning)
+     -3.0 |  24 | [position] Moon behind alpVir -> Moon 4.3 cubits in front of, 1.4 below alpVir (morning)
+     +0.1 |  25 | [position] ? 3 cubits betLib -> Venus 0.8 cubits behind, 3.2 below betLib (morning)
+     +3.4 |  26 | [position] Moon in front of alpLib -> Moon 0.5 cubits in front of, 2.6 below alpLib (morning)
+     +0.9 |  27 | [lunar_interval] Moon moonrise to sunrise 20 -> 17.5°
+     +1.2 |   1 | [not_visible] Mars -> Mars in Libra 17°, elongation -6°
+
+===== BM 35752: 22 Jun 134 BCE, SE 178, IV
+
+   Entry by entry, best month (months beginning 22 Jun 134 BCE):
+     ln L | night | entry -> computed
+     +3.3 |   3 | [position] Venus above etaGem -> Venus 0.0 cubits in front of, 0.2 above etaGem (morning)
+     +4.5 |   5 | [position] Venus 0.33 cubits above muGem -> Venus 0.3 cubits behind, 0.1 above muGem (morning)
+     +0.1 |   8 | [position] Moon 1 cubits below alpLib -> Moon 0.8 cubits behind, 2.2 below alpLib (evening)
+     +5.7 |  21 | [visibility] Jupiter first east Cancer -> Jupiter in Cancer 9°, elongation -11°
+
+   Entry by entry, best month of the strongest rival year (months beginning 10 Jun 217 BCE):
+     ln L | night | entry -> computed
+     +3.3 |   4 | [position] Venus above etaGem -> Venus 0.0 cubits in front of, 0.3 above etaGem (morning)
+     +5.0 |   6 | [position] Venus 0.33 cubits above muGem -> Venus 0.3 cubits behind, 0.3 above muGem (morning)
+     -2.4 |   9 | [position] Moon 1 cubits below alpLib -> Moon 1.1 cubits behind, 1.5 above alpLib (evening)
+     +4.7 |  29 | [visibility] Jupiter first east Cancer -> Jupiter in Cancer 9°, elongation -8°
+
+===== BM 33764: 4 Feb 124 BCE, SE 187, XI
+
+   Entry by entry, best month (months beginning 4 Feb 124 BCE, 6 Mar 124 BCE):
+     ln L | night | entry -> computed
+     +4.0 |  12 | [enters_sign] Mars Gemini -> Mars in Gemini 0°, elongation +91°
+     +2.8 |   2 | [position] Moon 1 cubits in front of Jupiter -> Moon 1.0 cubits in front of, 1.5 below Jupiter (evening)
+     -0.2 |   5 | [position] Moon 1.5 cubits in front of Mars -> Moon 4.4 cubits in front of, 3.3 below Mars (evening)
+     +4.5 |   8 | [position] Moon below delCnc -> Moon 0.1 cubits behind, 1.7 below delCnc (evening)
+     +2.9 |  10 | [position] Moon 0.67 cubits below rhoLeo -> Moon 0.8 cubits behind, 0.7 below rhoLeo (evening)
+     +2.4 |  13 | [position] Moon 1.67 cubits above alpVir -> Moon 1.0 cubits in front of, 1.8 above alpVir (evening)
+     +3.4 |  21 | [position] Moon behind betCap -> Moon 2.1 cubits behind, 0.8 below betCap (morning)
+     +1.3 |  26 | [lunar_interval] Moon moonrise to sunrise 18.33 -> 16.7°
+
+   Entry by entry, best month of the strongest rival year (months beginning 5 Feb 645 BCE, 5 Mar 645 BCE):
+     ln L | night | entry -> computed
+     +4.0 |  12 | [enters_sign] Mars Gemini -> Mars in Taurus 29°, elongation +87°
+     -2.6 |   4 | [position] Moon 1 cubits in front of Jupiter -> Moon 4.4 cubits in front of, 1.9 below Jupiter (evening)
+     +1.2 |   6 | [position] Moon 1.5 cubits in front of Mars -> Moon 3.0 cubits in front of, 3.2 below Mars (evening)
+     -1.4 |   8 | [position] Moon below delCnc -> Moon 5.7 cubits in front of, 2.2 below delCnc (evening)
+     +2.5 |  11 | [position] Moon 0.67 cubits below rhoLeo -> Moon 1.2 cubits behind, 0.9 below rhoLeo (evening)
+     +3.3 |  14 | [position] Moon 1.67 cubits above alpVir -> Moon 0.2 cubits behind, 1.8 above alpVir (evening)
+     +3.4 |  21 | [position] Moon behind betCap -> Moon 1.0 cubits behind, 0.7 below betCap (morning)
+     +0.4 |  26 | [lunar_interval] Moon moonrise to sunrise 18.33 -> 21.6°
+
+===== BM 33649: 14 Dec 123 BCE, SE 189, IX
+
+   Entry by entry, best month (months beginning 14 Dec 123 BCE, 13 Jan 122 BCE):
+     ln L | night | entry -> computed
+     +3.8 |   8 | [position] Moon 1.5 cubits below Saturn -> Moon 0.8 cubits behind, 1.4 below Saturn (evening)
+     +2.8 |  11 | [position] Moon in front of betTau/zetTau -> Moon 3.5 cubits in front of, 1.2 below zetTau (evening)
+     +2.9 |  13 | [position] Moon 1 cubits behind gamGem -> Moon 1.7 cubits behind, 1.5 above gamGem (evening)
+     +1.4 |  14 | [lunar_interval] Moon moonrise to sunset 8 -> 9.5°
+     +3.5 |  14 | [visibility] Mercury first east Sagittarius -> Mercury in Sagittarius 23°, elongation -17°
+     +0.9 |  17 | [position] ? 1 cubits theLeo -> Moon 0.2 cubits behind, 3.4 below theLeo (morning)
+     +4.2 |  22 | [position] Moon 3 cubits in front of betSco -> Moon 3.2 cubits in front of, 1.5 above betSco (morning)
+     +3.3 |  24 | [position] ? 1 cubits theOph -> Moon 1.1 cubits behind, 2.4 above theOph (morning)
+     +0.4 |  27 | [lunar_interval] Moon moonrise to sunrise 11 -> 14.2°
+     +3.4 |  12 | [station] Mars west -> Mars in Gemini 22°, elongation +136°, computed station 4 d later
+     +3.4 |  13 | [position] Moon 2.5 cubits in front of gamCnc -> Moon 1.5 cubits in front of, 2.0 below gamCnc (evening)
+     +1.6 |  14 | [lunar_interval] Moon moonset to sunrise 6.17 -> 6.5°
+     +1.5 |  15 | [lunar_interval] Moon sunrise to moonset 8 -> 6.9°
+     +1.0 |  16 | [lunar_interval] Moon sunset to moonrise 9 -> 11.3°
+     +4.7 |  17 | [position] ? 1 cubits gamVir -> Moon 1.2 cubits in front of, 0.2 above gamVir (morning)
+     -1.1 |  19 | [position] Moon 3 cubits above alpVir -> Moon 6.0 cubits behind, 2.9 above alpVir (morning)
+     +2.4 |  20 | [position] Moon alpLib/betLib -> Moon 1.2 cubits behind, 1.8 below betLib (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 9 Dec 345 BCE, 7 Jan 344 BCE):
+     ln L | night | entry -> computed
+     -3.0 |   8 | [position] Moon 1.5 cubits below Saturn -> Moon 74.0 cubits behind, 3.7 below Saturn (evening)
+     -3.0 |  11 | [position] Moon in front of betTau/zetTau -> Moon 6.0 cubits in front of, 0.8 below zetTau (evening)
+     +1.7 |  13 | [position] Moon 1 cubits behind gamGem -> Moon 0.2 cubits in front of, 2.2 above gamGem (evening)
+     +1.3 |  14 | [lunar_interval] Moon moonrise to sunset 8 -> 9.7°
+     -1.1 |  18 | [visibility] Mercury first east Sagittarius -> Mercury in Sagittarius 18°, elongation -21°
+     +0.0 |  17 | [position] ? 1 cubits theLeo -> Moon 0.2 cubits in front of, 2.7 below theLeo (morning)
+     +4.0 |  22 | [position] Moon 3 cubits in front of betSco -> Moon 3.6 cubits in front of, 1.3 above betSco (morning)
+     +4.0 |  24 | [position] ? 1 cubits theOph -> Moon 0.2 cubits behind, 1.8 above theOph (morning)
+     +0.6 |  27 | [lunar_interval] Moon moonrise to sunrise 11 -> 13.9°
+     +2.3 |  12 | [station] Mars west -> Mars in Gemini 4°, elongation +121°, computed station 12 d earlier
+     +4.1 |  13 | [position] Moon 2.5 cubits in front of gamCnc -> Moon 3.0 cubits in front of, 1.3 below gamCnc (evening)
+     +0.8 |  14 | [lunar_interval] Moon moonset to sunrise 6.17 -> 3.5°
+     +0.7 |  15 | [lunar_interval] Moon sunrise to moonset 8 -> 10.9°
+     -0.7 |  16 | [lunar_interval] Moon sunset to moonrise 9 -> 13.9°
+     +4.6 |  17 | [position] ? 1 cubits gamVir -> Moon 1.5 cubits in front of, 0.6 above gamVir (morning)
+     -0.8 |  19 | [position] Moon 3 cubits above alpVir -> Moon 5.8 cubits behind, 2.8 above alpVir (morning)
+     +2.6 |  20 | [position] Moon alpLib/betLib -> Moon 0.8 cubits behind, 2.1 below betLib (morning)
+
+===== BM 45798: 23 May 123 BCE, SE 189, III–IV
+
+   Entry by entry, best month (months beginning 23 May 123 BCE, 21 Jun 123 BCE):
+     ln L | night | entry -> computed
+     +4.8 |   3 | [position] Moon 4.5 cubits below epsLeo -> Moon 0.9 cubits in front of, 4.8 below epsLeo (evening)
+     +4.4 |   6 | [position] Moon 2 cubits behind betVir -> Moon 2.2 cubits behind, 0.8 above betVir (evening)
+     +1.1 |  10 | [position] ? 1.5 cubits betSco -> Moon 1.9 cubits in front of, 1.5 above betSco (evening)
+     +0.6 |  12 | [position] Moon 3.5 cubits behind theOph -> Moon 2.3 cubits behind, 2.5 above theOph (evening)
+     +3.8 |  15 | [position] Moon 3 cubits behind betCap -> Moon 2.2 cubits behind, 1.7 below betCap (morning)
+     +2.1 |  24 | [position] Moon 1 cubits behind Mars -> Moon 1.5 cubits behind, 2.2 below Mars (morning)
+     -1.7 |   1 | [position] ? 1.5 cubits epsLeo -> Moon 2.7 cubits in front of, 5.0 below epsLeo (evening)
+     +4.3 |   7 | [position] Moon 1.5 cubits in front of alpLib -> Moon 1.8 cubits in front of, 1.7 above alpLib (evening)
+     -0.4 |   9 | [position] Venus 4 cubits above zetTau -> Venus 0.2 cubits in front of, 0.2 above zetTau (morning)
+     +2.4 |  14 | [position] ? 1.5 cubits betCap/gamCap/delCap -> Moon 2.0 cubits in front of, 1.1 above gamCap (morning)
+     +0.5 |  20 | [position] Moon in front of betAri -> Moon 1.9 cubits in front of, 6.1 below betAri (morning)
+     +4.7 |  22 | [position] Venus 2.67 cubits above gamGem -> Venus 0.2 cubits behind, 2.5 above gamGem (morning)
+     +4.5 |  25 | [position] Moon below etaGem -> Moon 0.2 cubits in front of, 1.6 below etaGem (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 17 May 326 BCE, 16 Jun 326 BCE):
+     ln L | night | entry -> computed
+     +3.9 |   3 | [position] Moon 4.5 cubits below epsLeo -> Moon 1.9 cubits in front of, 3.6 below epsLeo (evening)
+     +2.9 |   6 | [position] Moon 2 cubits behind betVir -> Moon 0.8 cubits behind, 1.6 above betVir (evening)
+     -0.2 |  10 | [position] ? 1.5 cubits betSco -> Moon 2.8 cubits in front of, 1.3 above betSco (evening)
+     +1.7 |  12 | [position] Moon 3.5 cubits behind theOph -> Moon 2.0 cubits behind, 1.7 above theOph (evening)
+     +4.2 |  15 | [position] Moon 3 cubits behind betCap -> Moon 2.8 cubits behind, 3.0 below betCap (morning)
+     +2.0 |  25 | [position] Moon 1 cubits behind Mars -> Moon 1.6 cubits behind, 1.8 below Mars (morning)
+     -0.3 |   2 | [position] ? 1.5 cubits epsLeo -> Moon 2.7 cubits behind, 3.3 below epsLeo (evening)
+     +2.0 |   7 | [position] Moon 1.5 cubits in front of alpLib -> Moon 3.1 cubits in front of, 1.8 above alpLib (evening)
+     -0.4 |  12 | [position] Venus 4 cubits above zetTau -> Venus 0.3 cubits behind, 0.3 above zetTau (morning)
+     +1.9 |  14 | [position] ? 1.5 cubits betCap/gamCap/delCap -> Moon 1.5 cubits in front of, 0.1 below gamCap (morning)
+     +0.5 |  20 | [position] Moon in front of betAri -> Moon 0.7 cubits in front of, 6.4 below betAri (morning)
+     +4.5 |  24 | [position] Venus 2.67 cubits above gamGem -> Venus 0.2 cubits behind, 2.6 above gamGem (morning)
+     +4.4 |  25 | [position] Moon below etaGem -> Moon 0.3 cubits behind, 0.7 below etaGem (morning)
+
+===== BM 46148: 21 Apr 112 BCE, SE 200, I
+
+   Entry by entry, best month (months beginning 21 Apr 112 BCE):
+     ln L | night | entry -> computed
+     +4.4 |   3 | [position] ? 4 cubits above gamGem -> Moon 0.4 cubits behind, 3.6 above gamGem (evening)
+     +3.7 |   7 | [position] ? 1.5 cubits alpLeo -> Moon 0.6 cubits in front of, 1.5 below alpLeo (evening)
+     +5.2 |   9 | [position] Moon 3 cubits below Saturn -> Moon 0.7 cubits in front of, 3.1 below Saturn (evening)
+     +5.3 |  11 | [position] Moon 1.5 cubits below alpVir -> Moon 0.6 cubits in front of, 1.6 below alpVir (evening)
+     +1.1 |  14 | [lunar_interval] Moon moonrise to sunset 6.67 -> 4.6°
+     +1.4 |  15 | [lunar_interval] Moon sunrise to moonset 11 -> 12.5°
+
+   Entry by entry, best month of the strongest rival year (months beginning 21 Apr 652 BCE):
+     ln L | night | entry -> computed
+     +4.3 |   3 | [position] ? 4 cubits above gamGem -> Moon 0.7 cubits behind, 4.1 above gamGem (evening)
+     +3.4 |   7 | [position] ? 1.5 cubits alpLeo -> Moon 0.1 cubits in front of, 1.1 below alpLeo (evening)
+     -3.0 |   9 | [position] Moon 3 cubits below Saturn -> Moon 53.5 cubits behind, 0.8 below Saturn (evening)
+     +5.6 |  11 | [position] Moon 1.5 cubits below alpVir -> Moon 0.2 cubits behind, 1.5 below alpVir (evening)
+     +1.6 |  14 | [lunar_interval] Moon moonrise to sunset 6.67 -> 5.8°
+     +1.6 |  15 | [lunar_interval] Moon sunrise to moonset 11 -> 10.5°
+
+===== BM 35598: 12 Apr 103 BCE, SE 209, I
+
+   Entry by entry, best month (months beginning 12 Apr 103 BCE, 8 Aug 103 BCE, 6 Sep 103 BCE):
+     ln L | night | entry -> computed
+     +3.4 |  13 | [position] Moon in front of alpLib/betLib -> Moon 0.9 cubits in front of, 1.9 above alpLib (evening)
+     +1.6 |  15 | [lunar_interval] Moon sunset to moonrise 10 -> 10.4°
+     +3.7 |  17 | [position] Moon below Saturn -> Moon 0.6 cubits behind, 0.3 below Saturn (morning)
+     +4.8 |  19 | [position] Venus 1 cubits above zetTau -> Venus 0.5 cubits in front of, 1.4 above zetTau (evening)
+     -1.8 |  26 | [position] Moon 6.5 cubits below betAri -> Moon 6.2 cubits behind, 6.3 below betAri (morning)
+     +1.4 |  27 | [position] ? 1 cubits etaGem -> Venus 0.0 cubits behind, 0.9 above etaGem (evening)
+     +2.2 |  30 | [sign] Saturn Sagittarius -> Saturn in Sagittarius 21°, elongation -151°
+     +2.4 |   1 | [sign] Mars Leo -> Mars in Leo 18°, elongation +115°
+     +0.1 |   1 | [sign] Venus Virgo -> Venus in Virgo 28°, elongation +42°
+     +4.0 |   3 | [enters_sign] Venus Libra -> Venus in Libra 1°, elongation +42°
+     -2.8 |   1 | [sign] Mercury Leo -> Mercury in Virgo 13°, elongation +27°
+     +4.1 |   2 | [position] Mars 0.21 cubits betSco/delSco -> Mars 0.1 cubits behind, 0.4 above delSco (evening)
+     +3.4 |   3 | [position] Moon in front of betLib -> Moon 0.6 cubits in front of, 2.1 below betLib (evening)
+     -3.0 |   5 | [position] Moon 1.5 cubits in front of Mars -> Moon 4.9 cubits behind, 1.5 above Mars (evening)
+     +1.1 |   7 | [position] Moon behind Saturn -> Moon 1.6 cubits behind, 0.2 below Saturn (evening)
+     +2.0 |  10 | [position] Moon 2.5 cubits in front of Jupiter -> Moon 2.6 cubits in front of, 0.9 below Jupiter (evening)
+     -3.0 |  18 | [position] Moon in front of betGem -> Moon 15.9 cubits in front of, 4.4 below betGem (morning)
+     +1.8 |  20 | [position] Moon behind gamGem -> Moon 1.3 cubits behind, 2.5 above gamGem (morning)
+     +4.7 |  19 | [position] Mars 1 cubits above Venus -> Mars 0.2 cubits behind, 1.2 above Venus (morning)
+
+   Entry by entry, best month of the strongest rival year (months beginning 11 Apr 605 BCE, 7 Aug 605 BCE, 6 Sep 605 BCE):
+     ln L | night | entry -> computed
+     +3.4 |  13 | [position] Moon in front of alpLib/betLib -> Moon 1.7 cubits in front of, 1.8 above alpLib (evening)
+     -2.2 |  15 | [lunar_interval] Moon sunset to moonrise 10 -> -1.4°
+     +3.8 |  17 | [position] Moon below Saturn -> Moon 0.4 cubits in front of, 0.2 above Saturn (evening)
+     +5.0 |  19 | [position] Venus 1 cubits above zetTau -> Venus 0.2 cubits behind, 1.3 above zetTau (evening)
+     +1.1 |  26 | [position] Moon 6.5 cubits below betAri -> Moon 3.2 cubits behind, 6.3 below betAri (morning)
+     +1.3 |  27 | [position] ? 1 cubits etaGem -> Venus 0.7 cubits behind, 0.9 above etaGem (evening)
+     +2.2 |   1 | [sign] Saturn Sagittarius -> Saturn in Sagittarius 8°, elongation -138°
+     -2.8 |  30 | [sign] Mars Leo -> Mars in Libra 20°, elongation +146°
+     -0.6 |   1 | [sign] Venus Virgo -> Venus in Libra 0°, elongation +41°
+     +3.2 |   3 | [enters_sign] Venus Libra -> Venus in Libra 3°, elongation +42°
+     +0.5 |   1 | [sign] Mercury Leo -> Mercury in Leo 28°, elongation +9°
+     -3.0 |   2 | [position] Mars 0.21 cubits betSco/delSco -> Mars 14.3 cubits behind, 0.2 below delSco (evening)
+     -3.0 |   3 | [position] Moon in front of betLib -> Moon 8.8 cubits behind, 2.7 below betLib (evening)
+     +4.5 |   5 | [position] Moon 1.5 cubits in front of Mars -> Moon 1.4 cubits in front of, 1.4 above Mars (evening)
+     +1.1 |   5 | [position] Moon behind Saturn -> Moon 2.3 cubits behind, 0.2 below Saturn (evening)
+     -3.0 |   5 | [position] Moon 2.5 cubits in front of Jupiter -> Moon 23.8 cubits behind, 0.1 below Jupiter (evening)
+     +3.4 |  18 | [position] Moon in front of betGem -> Moon 3.7 cubits in front of, 3.2 below betGem (morning)
+     -3.0 |  19 | [position] Moon behind gamGem -> Moon 8.8 cubits behind, 3.3 above gamGem (morning)
+     -1.5 |  24 | [position] Mars 1 cubits above Venus -> Mars 11.5 cubits behind, 0.8 above Venus (morning)

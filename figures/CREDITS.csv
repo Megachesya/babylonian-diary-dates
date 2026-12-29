@@ -1,0 +1,6 @@
+file,caption,source,licence
+fig1-calibration.png / .svg,Probability claimed by the programs and share of right answers in the control runs,"our figure, from verification/control_*.csv",CC BY 4.0
+fig2-dates.png / .svg,The 31 proposed dates and the dated diaries of the eBL per decade,"our figure, from data/dates.csv and code/resources/dated_diary_years.json",CC BY 4.0
+fig4-all-months.png / .svg,"Likelihood of every lunar month 720-40 BCE for BM 41497, BM 47631 and BM 32334","our figure, from data/records.csv with program 2",CC BY 4.0
+fig3-BM41497-BM40079.jpg,"BM 41497 and BM 40079, obverse, at the same scale","photographs: electronic Babylonian Library / British Museum, © The Trustees of the British Museum; https://www.ebl.lmu.de/library/BM.41497 and https://www.ebl.lmu.de/library/BM.40079; modified: cropped, resized, labelled",CC BY-NC-SA 4.0
+ru/*,"The same figures with Russian labels, used in article-ru.docx",as above,as above

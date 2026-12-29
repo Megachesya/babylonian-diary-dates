@@ -1,0 +1,15 @@
+// A plain English translation, one line per line of the tablet. [ ] = restored by the editor (ignored by the program),
+// ? = uncertain, … = broken. A line of dashes is a ruling, @reverse starts the other side.
+// This is the text of BM 41497 without its number: the answer should be October-November 301 BCE.
+[…] Night of the 20th, last part of the night, the moon was 2 ½ cubits below ε Leonis […]
+[… Night] of the 23rd, overcast, rain DUL. The 23rd, in the morning, clouds were in the sky; at n[oon? …]
+[…] 1 cubit in front of α Librae. The 26th, moonrise to sunrise: 18° 50'; the sun [rose] in a “box” […]
+[…] That month, the equivalent was: barley, in the street (measured) by the royal sūtu-measure, 1 pān 4 sūt […]
+[…] At that time, Jupiter was in Gemini, Venus in Virgo, Mercury, in the beginning of the month, in Libra? […]
+[…] receded […,] 33 was the na (gauge); the 15th (and) 16th, the river level rose 8 fingers […]
+---
+[… Night] of the 1st, very overcast, gusty wind. The 1st, clouds crossed the sky; in the afternoon, a little rain shower.
+[…] …, there was a section of a rainbow in the east. Night of the 5th, clouds … the sky […]
+[... clou]ds were in the sky. Night of the 10th, beginning of the night, the moon was […] in front of η Pis[cium …]
+[…] Night of the 16th, sunset to moonrise: 10°; clouds were in the sky, the moon was surrounded by a halo […]
+[…] … Night of the 19th, last part of the night, the moon was 20 fingers behind α Leonis […]
